@@ -1,7 +1,8 @@
 ## [Home]()
 
 ## [Inception](Inception)
-*  [Bitacora 1](Bitacora I-1)
+
+* [Bitacora 1](Bitacora I-1)
 
 ## [Sprint 1](Sprint-1)
 

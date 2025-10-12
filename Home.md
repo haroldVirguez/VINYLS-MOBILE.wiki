@@ -1,10 +1,11 @@
-## Integrantes y Roles
-| Apellidos | Nombres  | Email Uniandes             | Usuario GitHub | Rol |
-|-----------|---------|---------------------------|---------------|------------|
-| Parra    | Fernando   | f.parrav@uniandes.edu.co  | [ferparrav7](https://github.com/ferparrav7)       | Desarrollador/Scrum Master         |
-| Serna Osorio   | Daniel | d.sernao@uniandes.edu.co | [dso-uniandes](https://github.com/dso-uniandes)      | Desarrollador         |
-| Hernandez Rubio     | Jonatan | je.hernandezr@uniandes.edu.co   | [jehernandezr](https://github.com/jehernandezr)        | Desarrollador         |
-| Virguez     | Harold | h.virgueze@uniandes.edu.co | [haroldVirguez](https://github.com/haroldVirguez)        | Desarrollador/DevOps         |
+## Integrantes
+| Apellidos | Nombres  | Email Uniandes             | Usuario GitHub |
+|-----------|-----------|---------------------------|----------------|
+| Parra     | Fernando  | f.parrav@uniandes.edu.co  | [ferparrav7](https://github.com/ferparrav7) |
+| Serna Osorio | Daniel | d.sernao@uniandes.edu.co | [dso-uniandes](https://github.com/dso-uniandes) |
+| Hernandez Rubio | Jonatan | je.hernandezr@uniandes.edu.co | [jehernandezr](https://github.com/jehernandezr) |
+| Virguez   | Harold   | h.virgueze@uniandes.edu.co | [haroldVirguez](https://github.com/haroldVirguez) |
+
 
 # 1. Acuerdos del equipo
 

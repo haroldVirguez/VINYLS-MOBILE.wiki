@@ -1,5 +1,5 @@
 ## [Home]()
-* [Contrato e Integrantes]()
+* [Integrantes]()
 
 ## [Inception](Inception)
 * [Backlog](Backlog)

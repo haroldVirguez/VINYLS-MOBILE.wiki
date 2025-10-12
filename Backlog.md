@@ -3,7 +3,6 @@
 * [Link del tablero](https://github.com/users/haroldVirguez/projects/3)
 * [Link prototipo figma Vinyls-mobile](https://www.figma.com/design/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=0-1&p=f&t=OVRQAbG3UxDsOsOs-0)
 
-# Backlog del Proyecto VINYLS-MOBILE
 
 A continuación se listan las Historias de Usuario (HU) definidas para el desarrollo del proyecto **VINYLS-MOBILE**, junto con sus enlaces correspondientes en GitHub.
 

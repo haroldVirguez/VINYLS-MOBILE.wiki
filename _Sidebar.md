@@ -1,5 +1,6 @@
 ## [Home]()
 * [Integrantes](#integrantes)
+* [Acuerdos Equipo](#1-acuerdos-del-equipo)
 
 ## [Inception](Inception)
 * [Backlog](Backlog)

@@ -2,8 +2,8 @@
 ### HU -- 
 #### Tareas
 
-* Maquetar El diseño
-* Integrar El end Point
+* Maquetar el Diseño
+* Integrar el End Point
 * Construir Navegacion
 * Construir Logica de Negocio
 * Realizar Test Unitario

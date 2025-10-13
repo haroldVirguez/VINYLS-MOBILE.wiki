@@ -1,6 +1,5 @@
 ## Historia Base
-### HU07 
-Como coleccionista quiero agregar un álbum al listado. 
+### HU07 - Como coleccionista quiero agregar un álbum al listado. 
 
 
 <br class="Apple-interchange-newline">

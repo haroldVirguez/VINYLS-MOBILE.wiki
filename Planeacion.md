@@ -27,12 +27,18 @@ Estimacion Total Por HU: 22 Puntos
 - Semanas/Sprint: 2
 - Sprints: 3
 
-** Sprint 1
+### Sprint 1
 - 2 HU
+- 44 Puntos Estimados
+- 96h Sprint -> Considerando la curva de aprendizaje del primer sprint se toma un ancho de banda del 80% por desarollador lo que genera una disponibilidad de horas de 76,8h
 
-** Sprint 2 
+### Sprint 2 
 - 3 HU
+- 66 Puntos Estimados
+- 96h Sprint
 
-** Sprint 3 
+### Sprint 3 
 - 3 HU
+- 66 Puntos Estimados
+- 96h Sprint
 

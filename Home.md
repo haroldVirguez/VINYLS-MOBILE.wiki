@@ -39,7 +39,7 @@ Todas las decisiones se tomarán **por consenso**.
 
 ---
 
-# 2. Metodología de trabajo
+## 2. Metodología de trabajo
 
 ### **Reunión fija semanal**
 - **Día y hora:** Todos los lunes de **6:00 p.m. a 7:00 p.m.** (hora Colombia).  

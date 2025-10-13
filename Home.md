@@ -7,7 +7,7 @@
 | Virguez   | Harold   | h.virgueze@uniandes.edu.co | [haroldVirguez](https://github.com/haroldVirguez) |
 
 
-# 1. Acuerdos del equipo
+## 1. Acuerdos del equipo
 
 ### **Acuerdo 1 – Puntualidad y cumplimiento**
 El equipo se compromete a asistir puntualmente a las reuniones programadas y entregar las tareas en las fechas acordadas.  

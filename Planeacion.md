@@ -13,7 +13,10 @@
 
 
 
-## Capcity
-
-
 ## Velocity
+
+- Desarrolladores: 4
+- Tiempo Por desarollador: 12h/semana
+- Semanas/Sprint: 2
+- Sprints: 3
+

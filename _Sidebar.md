@@ -7,7 +7,7 @@
 - [Backlog](Backlog)
 - [Prototype](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=1-2&p=f&t=IZ8Jxmst4fm9UX9i-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)
 - [Planeación](Planeación)
-- [Bitacora 1](Bitacora‐I‐1#bitacora-inception-1)
+- [Bitácora 1](Bitácora‐I‐1#bitácora-inception-1)
 
 
 ## [Sprint 1](Sprint-1)

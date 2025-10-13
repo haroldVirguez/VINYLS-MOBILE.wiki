@@ -46,6 +46,12 @@
 
 ---
 
+## 🎥 Evidencia
+<img width="488" height="85" alt="Screenshot 2025-10-12 at 9 10 34 PM" src="https://github.com/user-attachments/assets/16e56e29-deec-4325-b4f4-7ed6343f4885" />
+
+
+---
+
 ## 📅 Próxima reunión
 **Fecha tentativa:** 13 de octubre de 2025  
 **Objetivo:** Revisión de dudas, avances y objetivos del próximo etregable.

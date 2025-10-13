@@ -6,7 +6,7 @@
 * Integrar el End Point
 * Construir Navegacion
 * Construir Logica de Negocio
-* Realizar Test Unitario
+* Realizar Test Unitarios
 * Realizar Test de Integracion
 
 ### Puntuacion

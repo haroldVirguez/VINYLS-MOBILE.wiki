@@ -1,5 +1,5 @@
-## [Home]()
-- [Integrantes](#integrantes)
+## [Home](wiki)
+- [Integrantes](integrantes)
 - [Acuerdos Equipo](#1-acuerdos-del-equipo)
 - [Metodologia de Tabajo](#2-metodología-de-trabajo)
 

@@ -1,4 +1,4 @@
-# Bitacora Inception 1
+# Bitácora Inception 1
 
 # 🗓️ Bitácora de la Primera Reunión del Equipo de Desarrollo
 

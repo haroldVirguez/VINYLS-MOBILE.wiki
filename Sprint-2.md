@@ -1,7 +1,7 @@
 # 🏁 Historias de Usuario Implementadas
 
-Durante el Sprint 2, el equipo amplió las funcionalidades del sistema incorporando vistas y acciones orientadas tanto a **usuarios visitantes** como a **coleccionistas**.  
-Estas historias consolidan la gestión del catálogo musical, permitiendo la interacción con artistas y álbumes dentro de la aplicación.
+Durante el Sprint 2, el equipo continuará con la ampliación de funcionalidades, abarcando tanto las vistas de **artistas** como las acciones de **coleccionistas** para la gestión del catálogo musical.  
+El objetivo será fortalecer la estructura del sistema e incorporar la creación de contenido dentro de la aplicación.
 
 ---
 
@@ -16,7 +16,7 @@ Estas historias consolidan la gestión del catálogo musical, permitiendo la int
 ---
 
 ## ✅ Objetivo del Sprint
-- Implementar la visualización del listado de artistas dentro del catálogo.  
-- Habilitar las acciones de **creación de álbumes y tracks** por parte de los coleccionistas.  
-- Mantener la consistencia del diseño con los *mockups* definidos en Figma.  
-- Consolidar el flujo de gestión del catálogo para su posterior integración con el backend.
+- /implementar la vista de artistas y su integración con el catálogo de álbumes.  
+- Habilitar la creación de álbumes y tracks para los usuarios coleccionistas.  
+- Establecer la comunicación inicial con el backend para el manejo de datos dinámicos.  
+- Mantener la consistencia visual y la coherencia del flujo de navegación.

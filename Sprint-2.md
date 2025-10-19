@@ -1,4 +1,4 @@
-# 🏁 Historias de Usuario Implementadas
+# 🏁 Sprint 2 – Plan de Historias de Usuario
 
 Durante el Sprint 2, el equipo continuará con la ampliación de funcionalidades, abarcando tanto las vistas de **artistas** como las acciones de **coleccionistas** para la gestión del catálogo musical.  
 El objetivo será fortalecer la estructura del sistema e incorporar la creación de contenido dentro de la aplicación.
@@ -15,7 +15,7 @@ El objetivo será fortalecer la estructura del sistema e incorporar la creación
 
 ---
 
-## ✅ Objetivo del Sprint
+## 🎯 Objetivo del Sprint
 - /implementar la vista de artistas y su integración con el catálogo de álbumes.  
 - Habilitar la creación de álbumes y tracks para los usuarios coleccionistas.  
 - Establecer la comunicación inicial con el backend para el manejo de datos dinámicos.  

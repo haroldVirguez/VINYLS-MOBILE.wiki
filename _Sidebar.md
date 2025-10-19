@@ -10,6 +10,7 @@
 
 ## [Bitácoras](Bitácoras)
 - [Bitácora-1](Bitácora‐1)
+- [Bitácora-2](Bitácora‐2)
 
 
 ## [Sprint 1](Sprint-1)

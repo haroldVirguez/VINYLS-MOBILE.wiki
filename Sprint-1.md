@@ -11,8 +11,8 @@ Estas funcionalidades conforman la base del flujo de navegación principal dentr
 
 | 🆔 | **Descripción** | **Mockup** |
 |:--:|:----------------|:-----------|
-| **HU-01** | **Como usuario visitante** quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | <img width="180" height="400" alt="Mockup HU-01" src="https://github.com/user-attachments/assets/67476de3-272b-4cb7-bc14-c9231cc136d6" /> |
-| **HU-02** | **Como usuario visitante** quiero ver el detalle de un álbum para ampliar la información sobre él. | <img width="180" height="400" alt="Mockup HU-02" src="https://github.com/user-attachments/assets/3394166d-45bf-44f1-8319-a76cd67bc1dd" /> |
+| **HU01** | **Como usuario visitante** quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | <img width="180" height="400" alt="Mockup HU-01" src="https://github.com/user-attachments/assets/67476de3-272b-4cb7-bc14-c9231cc136d6" /> |
+| **HU02** | **Como usuario visitante** quiero ver el detalle de un álbum para ampliar la información sobre él. | <img width="180" height="400" alt="Mockup HU-02" src="https://github.com/user-attachments/assets/3394166d-45bf-44f1-8319-a76cd67bc1dd" /> |
 
 ---
 

@@ -1,6 +1,4 @@
-# Sprint 1
-
-# 🏁 Historias de Usuario Implementadas
+# 🏁 Sprint 1 – Plan de Historias de Usuario
 
 Durante el Sprint 1, el equipo se enfocará en el desarrollo de las primeras funcionalidades orientadas al **usuario visitante**, con el objetivo de permitir la exploración inicial del catálogo de álbumes y la visualización de su información general.  
 Estas historias conformarán la base de navegación principal dentro de la aplicación.
@@ -16,7 +14,7 @@ Estas historias conformarán la base de navegación principal dentro de la aplic
 
 ---
 
-## ✅ Objetivo del Sprint
+## 🎯 Objetivo del Sprint
 - Implementar la navegación básica entre el listado de álbumes y su vista de detalle.  
 - Definir la estructura inicial de componentes para las vistas de catálogo.  
 - Validar la coherencia visual y funcional con los *mockups* definidos en Figma.  

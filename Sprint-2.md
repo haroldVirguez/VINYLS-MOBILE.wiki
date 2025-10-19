@@ -1,4 +1,4 @@
-# 🚀 Sprint 2 – Historias de Usuario Implementadas
+# 🏁 Historias de Usuario Implementadas
 
 Durante el Sprint 2, el equipo amplió las funcionalidades del sistema incorporando vistas y acciones orientadas tanto a **usuarios visitantes** como a **coleccionistas**.  
 Estas historias consolidan la gestión del catálogo musical, permitiendo la interacción con artistas y álbumes dentro de la aplicación.
@@ -7,7 +7,7 @@ Estas historias consolidan la gestión del catálogo musical, permitiendo la int
 
 ## 📋 Historias de Usuario del Sprint 2
 
-| 🆔 | **Descripción** | **Mockup** |
+| ID | **Descripción** | **Mockup** |
 |:--:|:----------------|:-----------|
 | **HU03** | **Como usuario visitante** quiero ver el listado de artistas para escoger los que más me interesan. | <img width="180" height="400" alt="Mockup HU-03" src="https://github.com/user-attachments/assets/28897925-6d43-457a-9eef-6019a1a7f100" /> |
 | **HU07** | **Como coleccionista** quiero agregar un álbum al listado. | <img width="180" height="400" alt="Mockup HU-07" src="https://github.com/user-attachments/assets/4fa655dd-55cc-457d-ad41-de0e090b7aba" /> |

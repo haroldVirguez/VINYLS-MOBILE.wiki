@@ -2,8 +2,8 @@
 
 # 🏁 Historias de Usuario Implementadas
 
-Durante el Sprint 1, el equipo se centró en desarrollar las primeras funcionalidades orientadas al **usuario visitante**, enfocadas en la exploración del catálogo de álbumes y la visualización del detalle de cada uno.  
-Estas funcionalidades conforman la base del flujo de navegación principal dentro de la aplicación.
+Durante el Sprint 1, el equipo se enfocará en el desarrollo de las primeras funcionalidades orientadas al **usuario visitante**, con el objetivo de permitir la exploración inicial del catálogo de álbumes y la visualización de su información general.  
+Estas historias conformarán la base de navegación principal dentro de la aplicación.
 
 ---
 
@@ -17,6 +17,7 @@ Estas funcionalidades conforman la base del flujo de navegación principal dentr
 ---
 
 ## ✅ Objetivo del Sprint
-- Implementar la navegación básica entre la lista de álbumes y su vista de detalle.  
-- Asegurar coherencia visual con los *mockups* aprobados.  
-- Dejar preparada la estructura base para las siguientes funcionalidades (autenticación, favoritos, etc.).
+- Implementar la navegación básica entre el listado de álbumes y su vista de detalle.  
+- Definir la estructura inicial de componentes para las vistas de catálogo.  
+- Validar la coherencia visual y funcional con los *mockups* definidos en Figma.  
+- Dejar la base para la conexión posterior con el backend en sprints futuros.

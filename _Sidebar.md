@@ -9,7 +9,7 @@
 - [Planeación](Planeación)
 
 ## [Bitácoras](Bitácoras)
-- [Bitácora-1](Bitácora-1)
+- [Bitácora-1](Bitácora‐1)
 
 
 ## [Sprint 1](Sprint-1)

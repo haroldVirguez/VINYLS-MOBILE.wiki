@@ -17,17 +17,17 @@
 ## 🧩 Temas tratados
 ### 1. Avances en la implementación inicial
 
-Se dio inicio a la etapa de codificación del proyecto, enfocándose en la creación de la estructura base de la aplicación Android.
+- Se dio inicio a la etapa de codificación del proyecto, enfocándose en la creación de la estructura base de la aplicación Android.
 
-Se definió la arquitectura del proyecto siguiendo el patrón MVVM, integrando componentes de Android Jetpack como ViewModel, LiveData, y Room para el manejo de persistencia.
+- Se definió la arquitectura del proyecto siguiendo el patrón MVVM, integrando componentes de Android Jetpack como ViewModel, LiveData, y Room para el manejo de persistencia.
 
-Se implementó el primer módulo funcional, correspondiente a la pantalla principal, junto con su respectivo flujo de navegación y elementos de interfaz definidos previamente en Figma.
+- Se implementó el primer módulo funcional, correspondiente a la pantalla principal, junto con su respectivo flujo de navegación y elementos de interfaz definidos previamente en Figma.
 
-Se configuró la estructura de carpetas siguiendo las capas: model, view, viewmodel, repository, y service adapter, garantizando separación de responsabilidades y mantenibilidad del código.
+- Se configuró la estructura de carpetas siguiendo las capas: model, view, viewmodel, repository, y service adapter, garantizando separación de responsabilidades y mantenibilidad del código.
 
 ### 2. Integración de pruebas y validación del entorno
 
-Se ejecutaron pruebas básicas de funcionamiento en emuladores y dispositivos físicos, verificando la compatibilidad desde Android Lollipop (API 21) en adelante.
+- Se ejecutaron pruebas básicas de funcionamiento en emuladores y dispositivos físicos, verificando la compatibilidad desde Android Lollipop (API 21) en adelante.
 
 ---
 

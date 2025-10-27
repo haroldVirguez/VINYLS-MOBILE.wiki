@@ -28,6 +28,7 @@
 ### 2. Integración de pruebas y validación del entorno
 
 - Se ejecutaron pruebas básicas de funcionamiento en emuladores y dispositivos físicos, verificando la compatibilidad desde Android Lollipop (API 21) en adelante.
+- Se realizaron pruebas unitarias con el Framework JUnit4 - Kotlin
 
 ---
 

@@ -8,6 +8,7 @@
 - [Prototype](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=120-22&p=f&t=zB8TcUT1epDuJKZu-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A22)
 - [Planeación](Planeación)
 - [Bitácoras](Bitácoras)
+- [Retrospectiva](Retrospectiva)
 
 ## [Sprint 1](Sprint-1)
 

@@ -3,7 +3,7 @@
 # 🗓️ Bitácora de la Tercera Reunión del Equipo de Desarrollo
 
 **Fecha:** 26 de octubre de 2025  
-**Hora:** 9:59 p.m.  
+**Hora:** 9:59 a.m.  
 **Lugar:** Reunión virtual (Slack)  
 
 **Asistentes:**  

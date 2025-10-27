@@ -36,9 +36,10 @@
 
 - Finalizar la implementación de los módulos base la próxima semana.
 
-- Actualizar el tablero en GitHub Projects reflejando los avances de implementación y los issues detectados.
+- Actualizar el tablero en GitHub Projects reflejando los avances de implementación.
 
 - Preparar la documentación técnica inicial de la arquitectura y del entorno de desarrollo.
+
 
 ## 🚀 Plan para la Semana 4
 

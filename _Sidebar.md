@@ -11,6 +11,7 @@
 - [Retrospectiva](Retrospectiva)
 
 ## [Sprint 1](Sprint-1)
+- [Estrategia de Pruebas](Estrategia de Pruebas)
 
 ## [Sprint 2](Sprint-2)
 

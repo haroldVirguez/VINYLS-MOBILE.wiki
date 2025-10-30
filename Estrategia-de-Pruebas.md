@@ -75,4 +75,4 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 <img alt="diagrama-datos" src="https://github.com/user-attachments/assets/9846a744-ef72-4a73-b2f3-45dba2e5f8d6" />
 
 ### 1.9. Modelo de GUI  
-[Modelo GUI](#)  
+[Modelo GUI](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=120-22&p=f&t=zB8TcUT1epDuJKZu-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A22)  

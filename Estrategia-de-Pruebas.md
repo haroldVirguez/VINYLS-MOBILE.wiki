@@ -65,14 +65,11 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 ---
 
-### 1.6. Diagrama de Arquitectura  
-<img alt="diagrama-arquitectura" src="https://github.com/user-attachments/assets/87458dfd-ebec-4534-8473-015eb0ff7ee7" />
+### 1.6. Arquitectura 
+👉 [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EbtwAjQ-VxJKmllDYSgzj_IB1402z3VmWo82HLfXtmpUkg?e=Rpdmcd)
 
-### 1.7. Diagrama de Contexto  
-<img alt="diagrama-contexto" src="https://github.com/user-attachments/assets/d889d412-e6b5-4ddf-91fa-912080e7ecfd" />
+👉[Diagrama de Contexto](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EZDQHmJq_aNPqaQEDMBkpKcBN_L9biTUydF0HkTEnAjTQA?e=4qm830)
 
-### 1.8. Modelo de Datos  
-<img alt="diagrama-datos" src="https://github.com/user-attachments/assets/9846a744-ef72-4a73-b2f3-45dba2e5f8d6" />
+👉 [Modelo de Datos](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/ETTATREuEmVLkzDnYHDSfpUBSMkNkS7VpMXEK_Fkxpxegg?e=ZniHQJ)  
 
-### 1.9. Modelo de GUI  
-[Modelo GUI](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=120-22&p=f&t=zB8TcUT1epDuJKZu-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A22)  
+👉 [Modelo de GUI](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=120-22&p=f&t=zB8TcUT1epDuJKZu-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A22)  

@@ -19,3 +19,7 @@ Estas historias conformarán la base de navegación principal dentro de la aplic
 - Definir la estructura inicial de componentes para las vistas de catálogo.  
 - Validar la coherencia visual y funcional con los *mockups* definidos en Figma.  
 - Dejar la base para la conexión posterior con el backend en sprints futuros.
+
+---
+
+## 📊 Estrategia de Pruebas

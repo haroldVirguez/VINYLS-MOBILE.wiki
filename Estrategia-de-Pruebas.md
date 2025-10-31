@@ -1,11 +1,11 @@
 # 📊 Estrategia de Pruebas Spinify – Sprint 1  
 **MISW4203 – Ingeniería de Software Móvil**
 
-## 👥 Integrantes
+## 👥 Integrantes Equipo 3
 - Daniel Serna  
-- Fernando Parra  
+- Jonatan Hernández 
 - Harold Virgüez  
-- Jonatan Hernández  
+- Fernando Parra 
 
 ---
 
@@ -78,7 +78,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 | **ID** | **Objetivo** |
 |---------|---------------|
 | **OBJ01** | Validar las funcionalidades implementadas correspondientes a las Historias de Usuario HU01 (Consultar catálogo de álbumes) y HU02 (Consultar detalle de álbum), asegurando que cumplan los criterios de aceptación definidos. |
-| **OBJ02** | Detectar errores funcionales y de interfaz mediante pruebas manuales y pruebas E2E, garantizando la correcta interacción entre las vistas, el ViewModel y el consumo del servicio remoto. |
+| **OBJ02** | Detectar errores funcionales y de interfaz mediante pruebas manuales, automatizadas de interfaz y E2E, garantizando la correcta interacción entre la *View*, el *ViewModel* y el consumo del servicio remoto. |
 | **OBJ03** | Registrar y documentar los hallazgos encontrados durante las pruebas, incluyendo evidencias, pasos de reproducción y clasificación del tipo de defecto. |
 | **OBJ04** | Asegurar la estabilidad de la aplicación en dispositivos físicos y emuladores Android con versiones iguales o superiores a Android Lollipop. |
 | **OBJ05** | Validar la lógica de negocio y el manejo de datos mediante pruebas unitarias en las capas *ViewModel* y *Repository*, garantizando la consistencia de los resultados esperados sin depender de la interfaz de usuario. |
@@ -90,8 +90,9 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 La iteración de pruebas para el Sprint 1 tendrá una duración de 5 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint.  
 Durante este periodo se realizarán las siguientes actividades:
 
-- **2 días:** Implementación y ejecución de **pruebas manuales** sobre HU01 y HU02.  
-- **3 días:** Diseño y ejecución de **pruebas E2E automatizadas** y documentación de resultados.  
+- **2 días:** Implementación y ejecución de **pruebas manuales** 
+- **2 días:** Diseño y ejecución de **pruebas E2E automatizadas**.  
+- **1 día:** **Documentación y consolidación de resultados.**
 
 El tiempo total estimado es de **20 horas** de trabajo distribuido entre los cuatro integrantes encargados de las pruebas.
 
@@ -112,13 +113,6 @@ Se tendrá una dedicación aproximada de **8 horas semanales cada uno**. Cada in
 - Conocimiento en **Android (Kotlin, MVVM, Retrofit)** y **consumo de APIs REST**.  
 - Experiencia básica en herramientas de prueba como **Espresso** y **Kraken**.  
 - Familiaridad con GitHub, Kanban, y gestión de issues para seguimiento de defectos.  
-
-**Distribución general:**
-- **Ingeniero 1:** HU01 – Consultar catálogo de álbumes  
-- **Ingeniero 2:** HU01 – Soporte, integración de pruebas E2E y documentación de defectos   
-- **Ingeniero 3:** HU02 – Consultar detalle de álbum
-- **Ingeniero 4:** HU02 – Soporte, integración de pruebas E2E y documentación de defectos
-
 
 #### 2.3.2. Recursos Computacionales
 
@@ -166,32 +160,24 @@ Estas técnicas se aplicarán sobre las funcionalidades implementadas (HU01 y HU
 
 ---
 
-### 2.5. Distribución de Esfuerzo
+### 2.5. Distribución de Esfuerzo y Responsabilidades
 
-El esfuerzo de pruebas se distribuye entre los cuatro integrantes responsables de su planeación, ejecución y documentación.  
+El esfuerzo de pruebas se concentra en los **últimos 5 días del Sprint 1**, distribuyéndose entre los cuatro integrantes responsables de su ejecución y documentación.  
 La estrategia prioriza la automatización, complementada con pruebas manuales iniciales y validaciones unitarias sobre la lógica de negocio.
 
 | **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
-| Ejecución de pruebas manuales iniciales sobre HU01 y HU02 | Ingeniero 1 | 3 horas | Dispositivo físico / Emulador | OBJ01, OBJ02 |
-| Implementación de pruebas unitarias en ViewModel y Repository | Ingeniero 1 y 3 | 4 horas | JUnit / Mockito | OBJ01, OBJ05 |
-| Diseño y desarrollo de pruebas automatizadas de interfaz | Ingeniero 2 | 5 horas | Android Studio / Espresso | OBJ01, OBJ02, OBJ05 |
-| Implementación de pruebas E2E automatizadas | Ingeniero 2 y 4 | 6 horas | Kraken | OBJ01, OBJ02, OBJ03, OBJ04 |
-| Documentación de hallazgos y registro de issues | Todos | 3 horas | GitHub Issues / Wiki | OBJ03 |
-| Revisión final y validación cruzada | Todos | 2 horas | — | OBJ04 |
+| Pruebas manuales sobre HU01 y HU02 | Daniel Serna | 2 días | Dispositivo físico / Emulador | OBJ01, OBJ02 |
+| Pruebas unitarias en ViewModel y Repository | Harold Virgüez | 2 días | JUnit / Mockito | OBJ01, OBJ05 |
+| Pruebas automatizadas de interfaz (Espresso) | Jonatan Hernández | 2 días | Android Studio / Espresso | OBJ01, OBJ02, OBJ05 |
+| Pruebas E2E automatizadas (Kraken) | Fernando Parra | 2 días | Kraken | OBJ01, OBJ02, OBJ03, OBJ04 |
+| Documentación y validación final | Todo el equipo | 1 día | GitHub / Wiki | OBJ03, OBJ04 |
 
+<img alt="diagrama-gantt drawio" src="https://github.com/user-attachments/assets/02a60d28-5856-45ff-bf44-06df88d1b6c4" />
 
-### 2.5.1. Asignación de Responsabilidad Durante la Estrategia
-
-| **Rol / Integrante** | **Responsabilidades principales** |
-|-----------------------|----------------------------------|
-| **Ing. 1 – Daniel Serna** | Responsable principal de las pruebas de la **HU01 (Consultar catálogo de álbumes)**, incluyendo la validación manual de criterios de aceptación, la ejecución de pruebas unitarias en la capa *ViewModel* y *Repository*, y el soporte a las pruebas automatizadas de interfaz. |
-| **Ing. 2 – Jonatan Hernández** | Soporte técnico e integración para la **HU01**, encargado de la **implementación de pruebas E2E con Kraken** y la automatización de flujos con Espresso, además de la documentación de hallazgos y generación de evidencias. |
-| **Ing. 3 – Harold Virgüez** | Responsable principal de las pruebas de la **HU02 (Consultar detalle de álbum)**, desarrollando **pruebas unitarias sobre ViewModel y Repository**, y verificando la correcta visualización de la información y estabilidad del módulo. |
-| **Ing. 4 – Fernando Parra** | Soporte e integración para la **HU02**, encargado de las **pruebas E2E con Kraken**, consolidación de resultados, validación de regresiones y registro de defectos en GitHub Issues. |
-
-<img alt="diagrama-gantt" src="https://github.com/user-attachments/assets/3022946a-acc0-4325-8833-950bb22cde1f" />
-
-
----
-
+> **Resumen:**  
+> - **Días 1–2:** pruebas manuales y unitarias (Daniel, Harold)  
+> - **Días 3–4:** pruebas automatizadas (Jonatan, Fernando)  
+> - **Día 5:** documentación y cierre colaborativo del equipo  
+>  
+> Esta distribución asegura que todas las capas del patrón **MVVM** sean validadas (unitarias, interfaz y E2E), manteniendo la trazabilidad y cobertura durante los cinco días de la iteración.

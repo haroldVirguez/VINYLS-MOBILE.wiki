@@ -81,6 +81,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 | **OBJ02** | Detectar errores funcionales y de interfaz mediante pruebas manuales y pruebas E2E, garantizando la correcta interacción entre las vistas, el ViewModel y el consumo del servicio remoto. |
 | **OBJ03** | Registrar y documentar los hallazgos encontrados durante las pruebas, incluyendo evidencias, pasos de reproducción y clasificación del tipo de defecto. |
 | **OBJ04** | Asegurar la estabilidad de la aplicación en dispositivos físicos y emuladores Android con versiones iguales o superiores a Android Lollipop. |
+| **OBJ05** | Validar la lógica de negocio y el manejo de datos mediante pruebas unitarias en las capas *ViewModel* y *Repository*, garantizando la consistencia de los resultados esperados sin depender de la interfaz de usuario. |
 
 ---
 
@@ -92,7 +93,7 @@ Durante este periodo se realizarán las siguientes actividades:
 - **2 días:** Implementación y ejecución de **pruebas manuales** sobre HU01 y HU02.  
 - **3 días:** Diseño y ejecución de **pruebas E2E automatizadas** y documentación de resultados.  
 
-El tiempo total estimado es de **20 horas** de trabajo distribuido entre los tres integrantes encargados de las pruebas.
+El tiempo total estimado es de **20 horas** de trabajo distribuido entre los cuatro integrantes encargados de las pruebas.
 
 ---
 
@@ -150,6 +151,7 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 
 ---
 
+
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de Pruebas
 
 A continuación, se describen las técnicas, niveles y tipos de pruebas seleccionados para la estrategia de Spinify.  
@@ -158,22 +160,24 @@ Estas técnicas se aplicarán sobre las funcionalidades implementadas (HU01 y HU
 | **TNT ID** | **Técnica** | **Nivel** | **Tipos** | **Objetivo(s)** | **Justificación** |
 |-------------|-------------|-----------|------------|-----------------|-------------------|
 | **TNT01** | Prueba manual funcional | Sistema | Enfoque positivo, Caja negra, Exploración | OBJ01, OBJ02 | Evalúa el flujo principal de las historias HU01 y HU02, verificando que las vistas carguen correctamente los datos provenientes del backend y que la interfaz responda de acuerdo con los criterios de aceptación. |
-| **TNT02** | Pruebas automatizadas de interfaz (Espresso) | Sistema | Enfoque positivo, Funcional, Caja negra, UI | OBJ01, OBJ02 | Valida automáticamente la correcta comunicación entre la *View* y el *ViewModel*, asegurando que la información de los álbumes y sus detalles se renderice correctamente en la interfaz. |
-| **TNT03** | Pruebas E2E automatizadas (Kraken) | Sistema | Enfoque mixto, Funcional, Caja negra, E2E | OBJ01, OBJ20, OBJ03 | Simula el comportamiento del usuario desde el inicio hasta el detalle de un álbum, comprobando que las capas *View*, *ViewModel* y *Model* funcionen de forma integrada y estable tanto en dispositivos físicos como virtuales. |
+| **TNT02** | Pruebas unitarias | Componente | Enfoque positivo, Caja blanca, Funcional | OBJ01, OBJ05 | Se aplican sobre los métodos de la capa *ViewModel* y *Repository* para validar la lógica de negocio, transformación de datos y manejo de errores sin depender de la interfaz. |
+| **TNT03** | Pruebas automatizadas de interfaz (Espresso) | Sistema | Enfoque positivo, Funcional, Caja negra, UI | OBJ01, OBJ02, OBJ05 | Valida automáticamente la correcta comunicación entre la *View* y el *ViewModel*, asegurando que la información de los álbumes y sus detalles se renderice correctamente en la interfaz. |
+| **TNT04** | Pruebas E2E automatizadas (Kraken) | Sistema | Enfoque mixto, Funcional, Caja negra, E2E | OBJ01, OBJ02, OBJ03, OBJ04 | Simula el comportamiento del usuario desde el inicio hasta el detalle de un álbum, comprobando que las capas *View*, *ViewModel* y *Model* funcionen de forma integrada y estable tanto en dispositivos físicos como virtuales. |
 
 ---
 
 ### 2.5. Distribución de Esfuerzo
 
-El esfuerzo de pruebas se distribuye entre los tres integrantes responsables de su planeación, ejecución y documentación.  
-La estrategia de esfuerzo sigue el principio de la pirámide de automatización, priorizando pruebas automatizadas (Espresso y Kraken) sobre pruebas manuales repetitivas.
+El esfuerzo de pruebas se distribuye entre los cuatro integrantes responsables de su planeación, ejecución y documentación.  
+La estrategia prioriza la automatización, complementada con pruebas manuales iniciales y validaciones unitarias sobre la lógica de negocio.
 
-| **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo(s)** |
+| **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
-| Ejecución de pruebas manuales iniciales sobre HU01 y HU02 | Ingeniero 1 | 4 horas | Dispositivo físico / emulador | OBJ01, OBJ02, OBJ04 |
-| Diseño y desarrollo de pruebas automatizadas de interfaz (Espresso) | Ingeniero 2 | 6 horas | Android Studio + Espresso | OBJ02, OBJ03 |
-| Implementación de pruebas E2E automatizadas (Kraken) | Ingeniero 3 | 6 horas | Kraken | OBJ01, OBJ02, OBJ03, OBJ04 |
-| Documentación de hallazgos y reporte de issues | Todos | 4 horas | GitHub Issues / Wiki | OBJ03 |
+| Ejecución de pruebas manuales iniciales sobre HU01 y HU02 | Ingeniero 1 | 3 horas | Dispositivo físico / Emulador | OBJ01, OBJ02 |
+| Implementación de pruebas unitarias en ViewModel y Repository | Ingeniero 1 y 3 | 4 horas | JUnit / Mockito | OBJ01, OBJ05 |
+| Diseño y desarrollo de pruebas automatizadas de interfaz | Ingeniero 2 | 5 horas | Android Studio / Espresso | OBJ01, OBJ02, OBJ05 |
+| Implementación de pruebas E2E automatizadas | Ingeniero 2 y 4 | 6 horas | Kraken | OBJ01, OBJ02, OBJ03, OBJ04 |
+| Documentación de hallazgos y registro de issues | Todos | 3 horas | GitHub Issues / Wiki | OBJ03 |
 | Revisión final y validación cruzada | Todos | 2 horas | — | OBJ04 |
 
 
@@ -181,8 +185,13 @@ La estrategia de esfuerzo sigue el principio de la pirámide de automatización,
 
 | **Rol / Integrante** | **Responsabilidades principales** |
 |-----------------------|----------------------------------|
-| **Ingeniero 1 – Daniel Serna** | Responsable principal de las pruebas de la **HU01 (Consultar catálogo de álbumes)**, incluyendo la validación manual de criterios de aceptación y la ejecución inicial de pruebas automatizadas con Espresso. |
-| **Ingeniero 2 – Jonatan Hernández** | Soporte técnico y de integración para la **HU01**, encargado de la **implementación de pruebas E2E con Kraken**, la documentación de hallazgos y la generación de evidencias en el repositorio. |
-| **Ingeniero 3 – Harold Virgüez** | Responsable principal de las pruebas de la **HU02 (Consultar detalle de álbum)**, enfocadas en la verificación de la correcta visualización de la información, flujo de navegación y estabilidad del módulo. |
-| **Ingeniero 4 – Fernando** | Soporte técnico y de integración para la **HU02**, encargado de la **implementación de pruebas E2E con Kraken**, consolidación de resultados y registro de defectos en GitHub Issues. |
+| **Ing. 1 – Daniel Serna** | Responsable principal de las pruebas de la **HU01 (Consultar catálogo de álbumes)**, incluyendo la validación manual de criterios de aceptación, la ejecución de pruebas unitarias en la capa *ViewModel* y *Repository*, y el soporte a las pruebas automatizadas de interfaz. |
+| **Ing. 2 – Jonatan Hernández** | Soporte técnico e integración para la **HU01**, encargado de la **implementación de pruebas E2E con Kraken** y la automatización de flujos con Espresso, además de la documentación de hallazgos y generación de evidencias. |
+| **Ing. 3 – Harold Virgüez** | Responsable principal de las pruebas de la **HU02 (Consultar detalle de álbum)**, desarrollando **pruebas unitarias sobre ViewModel y Repository**, y verificando la correcta visualización de la información y estabilidad del módulo. |
+| **Ing. 4 – Fernando Parra** | Soporte e integración para la **HU02**, encargado de las **pruebas E2E con Kraken**, consolidación de resultados, validación de regresiones y registro de defectos en GitHub Issues. |
+
+<img alt="diagrama-gantt" src="https://github.com/user-attachments/assets/3022946a-acc0-4325-8833-950bb22cde1f" />
+
+
+---
 

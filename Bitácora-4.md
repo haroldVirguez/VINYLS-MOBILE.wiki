@@ -1,7 +1,7 @@
 # 🗓️ Bitácora de la Cuarta Reunión del Equipo de Desarrollo
 
 **Fecha:** 29 de Octubre de 2025  
-**Hora:** 7:02 p.m.
+**Hora:** 7:02 p.m.  
 **Lugar:** Reunión virtual (Slack)  
 
 **Asistentes:**  

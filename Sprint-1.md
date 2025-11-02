@@ -22,5 +22,5 @@ Estas historias conformarán la base de navegación principal dentro de la aplic
 
 ---
 
-## 📊 Estrategia de Pruebas
-## 📊 Analisis de Resultados
+## 📊 [Estrategia de Pruebas](Estrategia-de-Pruebas)
+## ✅ [Análisis de Resultados](Análisis-de-Resultados)

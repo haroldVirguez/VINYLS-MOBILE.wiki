@@ -4,6 +4,18 @@ Durante la iteración se ejecutaron dos tipos principales de pruebas: **pruebas 
 
 ---
 
+## ✍️ Pruebas Manuales Funcionales
+
+Las pruebas manuales se ejecutaron sobre las historias **HU01** y **HU02**, validando el flujo principal de navegación en la aplicación **Vinyls**.  
+Durante la ejecución, se comprobó que las vistas cargaran correctamente la información proveniente del backend, incluyendo los datos de los álbumes y sus detalles.
+
+**Resultado de la ejecución:**  
+Todas las pruebas manuales se completaron exitosamente, sin presentar fallos en la carga de información ni en la interacción con la interfaz.
+
+📹 Se adjunta **video de la ejecución completa** mostrando la navegación entre la lista y el detalle de álbumes, así como el comportamiento esperado de la aplicación.
+
+---
+
 ## 🧪 Pruebas Unitarias (JUnit)
 
 Las pruebas unitarias fueron ejecutadas sobre el *flavor* `e2eDebug` mediante Gradle, con el siguiente comando:
@@ -80,8 +92,14 @@ Vinyls-android/
 
 ---
 
-## 🧩 Conclusión
+### 🧩 Conclusiones de la Estrategia de Pruebas
 
-La estrategia de pruebas fue ejecutada satisfactoriamente.  
-Los módulos unitarios y funcionales demostraron estabilidad, y las pruebas E2E confirmaron el correcto funcionamiento de los flujos principales de la aplicación.  
-Con ello, se garantiza que la versión entregada del *flavor* `e2eDebug` cumple los criterios de calidad establecidos para esta iteración.
+La estrategia de pruebas aplicada permitió validar el correcto funcionamiento de la aplicación **Vinyls** desde diferentes niveles y perspectivas.
+
+- Las **pruebas manuales funcionales (TNT01)** verificaron que las historias HU01 y HU02 cumplieran con los criterios de aceptación, asegurando que las vistas principales cargaran datos reales desde el backend.  
+- Las **pruebas unitarias (TNT02)** garantizaron la estabilidad de la capa lógica (`ViewModel` y `Repository`), validando la transformación de datos y el manejo de errores sin depender de la interfaz.  
+- Las **pruebas automatizadas de interfaz (TNT03)** con Espresso confirmaron la correcta comunicación entre la `View` y el `ViewModel`, comprobando que los datos de los álbumes se muestren correctamente.  
+- Las **pruebas E2E (TNT04)** con Kraken simularon el recorrido completo del usuario, desde la lista hasta el detalle de un álbum, validando la integración de las capas `View`, `ViewModel` y `Model`.
+
+En conjunto, estas pruebas ofrecen una cobertura integral del sistema, evidenciando que la aplicación es **estable, funcional y coherente**.  
+Además, los resultados positivos respaldan la calidad de la arquitectura MVVM implementada y proporcionan una base sólida para futuras iteraciones o ampliaciones del sistema.

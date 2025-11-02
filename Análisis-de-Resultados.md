@@ -12,7 +12,8 @@ Durante la ejecución, se comprobó que las vistas cargaran correctamente la inf
 **Resultado de la ejecución:**  
 Todas las pruebas manuales se completaron exitosamente, sin presentar fallos en la carga de información ni en la interacción con la interfaz.
 
-📹 Se adjunta **video de la ejecución completa** mostrando la navegación entre la lista y el detalle de álbumes, así como el comportamiento esperado de la aplicación.
+📹 Se adjunta **video de la ejecución completa**(https://uniandes-my.sharepoint.com/:v:/g/personal/d_sernao_uniandes_edu_co/Ee9YlHtc4pVCtDrytIgBITEBPZduD-v5MrwO3nFQtJOvug?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uBCccw) mostrando la navegación entre la lista y el detalle de álbumes, así como el comportamiento esperado de la aplicación.
+
 
 ---
 

@@ -23,3 +23,4 @@ Estas historias conformarán la base de navegación principal dentro de la aplic
 ---
 
 ## 📊 Estrategia de Pruebas
+## 📊 Analisis de Resultados

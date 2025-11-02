@@ -8,3 +8,7 @@
 ### Diagrama Contexto
 
 <img  alt="image" src="https://github.com/user-attachments/assets/a515f6eb-5211-4297-845a-61d5ccdeb2fe" />
+
+### Diagrama de Arquitectura
+
+<img alt="image" src="https://github.com/user-attachments/assets/e12bcc43-8a93-4385-8d7b-600134372429" />

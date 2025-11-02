@@ -23,6 +23,7 @@ Los resultados se almacenan automáticamente en la carpeta:
 app/build/reports/tests/testE2eDebugUnitTest/index.html
 ```
 El archivo `index.html` presenta un resumen visual con los escenarios ejecutados y tiempos de respuesta.
+
 <img alt="Screenshot 2025-11-02 at 6 07 21 PM" src="https://github.com/user-attachments/assets/12342c54-3065-4736-b31a-e19796b53027" />
 ---
 

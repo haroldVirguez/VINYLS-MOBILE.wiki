@@ -12,3 +12,7 @@
 ### Diagrama de Arquitectura
 
 <img alt="image" src="https://github.com/user-attachments/assets/e12bcc43-8a93-4385-8d7b-600134372429" />
+
+### Diagrama de GUI
+
+[FIGMA](https://www.figma.com/proto/XXYBEsHXggBVuupaVCttnD/Vinyls?node-id=120-22&p=f&t=IehWqcjD3LutLyWH-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A22)

@@ -13,6 +13,7 @@
 ## [Sprint 1](Sprint-1)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - [Análisis de Resultados](Análisis-de-Resultados)
+- [Arquitectura](Arquitectura)
 
 ## [Sprint 2](Sprint-2)
 

@@ -29,7 +29,7 @@
 - Se discutió la estrategia de pruebas y la integración de pruebas automatizadas con **Espresso** y **JUnit4** para validar el comportamiento de los módulos funcionales.  
 - Se acordó incluir pruebas **E2E** con **Kraken**, asegurando que las historias de usuario seleccionadas estén cubiertas.  
 - Se inició la actualización del **README** y la **wiki** con la documentación técnica del sistema, instrucciones de despliegue y guía de contribución.  
-- Se revisó la necesidad de etiquetar la versión actual como **release** y subir el **APK** al repositorio para cumplir los criterios de entrega.  
+- Se revisó la necesidad de etiquetar la versión actual como **release** y subir el **APK** al repositorio.
 
 ---
 

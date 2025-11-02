@@ -13,13 +13,11 @@
 
 ### 1.1. Nombre de la Aplicación: **Spinify**
 
-### 1.2. Versión: **1.0**
-
-### 1.3. Video Explicativo  
+### 1.2. Versión: **1.0** 
 
 ---
 
-### 1.4. Descripción  
+### 1.3. Descripción  
 **Spinify** es una aplicación móvil que permite a los usuarios explorar y gestionar información sobre el mundo musical de forma organizada y atractiva.  
 La plataforma está dirigida tanto a **visitantes**, interesados en descubrir artistas y álbumes, como a **coleccionistas registrados**, que pueden enriquecer el catálogo y compartir sus gustos musicales.
 
@@ -33,7 +31,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 ---
 
-### 1.5. Funcionalidades Core
+### 1.4. Funcionalidades Core
 
 #### 🎵 Álbum
 - **Catálogo de álbumes:** Permite a los usuarios navegar por un catálogo visual e interactivo de álbumes, con opciones de búsqueda y filtrado.  
@@ -60,7 +58,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 ---
 
-### 1.6. Arquitectura 
+### 1.5. Arquitectura 
 👉 [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EbtwAjQ-VxJKmllDYSgzj_IB1402z3VmWo82HLfXtmpUkg?e=Rpdmcd)
 
 👉[Diagrama de Contexto](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EZDQHmJq_aNPqaQEDMBkpKcBN_L9biTUydF0HkTEnAjTQA?e=4qm830)

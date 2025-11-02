@@ -26,7 +26,7 @@ El archivo `index.html` presenta un resumen visual con los escenarios ejecutados
 <img alt="Screenshot 2025-11-02 at 6 07 21 PM" src="https://github.com/user-attachments/assets/12342c54-3065-4736-b31a-e19796b53027" />
 ---
 
-## 🤖 Pruebas End-to-End (Kraken, Appium y Cucumber)
+## 🤖 Pruebas End-to-End (Kraken)
 
 Las pruebas E2E se ejecutaron con el comando:
 

@@ -64,6 +64,9 @@ Los reportes se encuentran en el módulo `e2e-kraken`, dentro del directorio:
 
 El archivo `index.html` presenta un resumen visual con los escenarios ejecutados, tiempos de respuesta y dispositivo utilizado.
 
+<img alt="image" src="https://github.com/user-attachments/assets/7d2e46ec-4517-4813-8270-458c1561c008" />
+
+
 ---
 
 ## ⚠️ Registro y seguimiento de errores

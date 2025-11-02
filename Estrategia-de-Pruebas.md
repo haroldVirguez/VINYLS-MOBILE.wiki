@@ -179,5 +179,3 @@ La estrategia prioriza la automatización, complementada con pruebas manuales in
 > - **Días 1–2:** pruebas manuales y unitarias (Daniel, Harold)  
 > - **Días 3–4:** pruebas automatizadas (Jonatan, Fernando)  
 > - **Día 5:** documentación y cierre colaborativo del equipo  
->  
-> Esta distribución asegura que todas las capas del patrón **MVVM** sean validadas (unitarias, interfaz y E2E), manteniendo la trazabilidad y cobertura durante los cinco días de la iteración.

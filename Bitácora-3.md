@@ -52,7 +52,7 @@
 ---
 
 ## 🎥 Evidencia
-<img width="808" height="83" alt="image" src="https://github.com/user-attachments/assets/58359605-940b-491d-a26d-65ec2563d9ce" />
+<img width="499" height="62" alt="image" src="https://github.com/user-attachments/assets/58359605-940b-491d-a26d-65ec2563d9ce" />
 
 ---
 

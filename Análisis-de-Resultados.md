@@ -22,6 +22,7 @@ Los resultados se almacenan automáticamente en la carpeta:
 ```
 app/build/reports/tests/testE2eDebugUnitTest/index.html
 ```
+El archivo `index.html` presenta un resumen visual con los escenarios ejecutados y tiempos de respuesta.
 
 ---
 
@@ -45,10 +46,7 @@ El entorno de pruebas se ejecutó con Appium (servidor en `http://127.0.0.1:4723
 **Evidencia generada:**
 Los reportes se encuentran en el módulo `e2e-kraken`, dentro del directorio:
 ```
-e2e-kraken/reports/
-  ├── index.html
-  ├── cucumber_report.json
-  └── screenshots/ (si se detectan fallos)
+./e2e-kraken/reports/index.html
 ```
 
 El archivo `index.html` presenta un resumen visual con los escenarios ejecutados, tiempos de respuesta y dispositivo utilizado.

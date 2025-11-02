@@ -30,7 +30,7 @@
 ---
 
 ## 🎥 Evidencia
-<img width="835" height="147" alt="image" src="https://github.com/user-attachments/assets/86564e24-5518-4f21-8e17-937277593c52" />
+<img width="499" height="62" alt="image" src="https://github.com/user-attachments/assets/86564e24-5518-4f21-8e17-937277593c52" />
 
 ---
 

@@ -44,6 +44,30 @@ El archivo `index.html` presenta un resumen visual con los escenarios ejecutados
 
 <img alt="Screenshot 2025-11-02 at 6 07 21 PM" src="https://github.com/user-attachments/assets/12342c54-3065-4736-b31a-e19796b53027" />
 ---
+🤖 Pruebas End-to-End (E2E) con Espresso
+
+Las pruebas E2E fueron implementadas con Espresso sobre el flavor e2eDebug, validando flujos completos de usuario y la integración entre vistas, ViewModels y adaptadores.
+
+Archivo principal:
+
+```
+app/src/androidTestE2e/java/com/team3/vinyls/e2e/E2EAlbumsFlowTest.kt
+```
+Escenario probado (listAlbums_and_openAlbumDetail_displaysMockData):
+
+Verifica que el listado de álbumes (RecyclerView) se renderice correctamente.
+
+Simula el toque sobre el primer elemento.
+
+Comprueba que la pantalla de detalle muestre el título "Mock Album 1" y los campos de descripción y tracks visibles.
+
+Resultados:
+
+✅ Todas las pruebas E2E pasaron exitosamente.
+
+<p align="center"> <img alt="Ejecución de prueba E2E con Espresso" src="https://github.com/user-attachments/assets/e2e-espresso-demo.gif" width="700"> </p>
+
+<img width="1918" height="661" alt="image" src="https://github.com/user-attachments/assets/d0f633ef-4666-4385-831b-982baf526e9d" />
 
 ## 🤖 Pruebas End-to-End (Kraken)
 

@@ -21,6 +21,10 @@ Todas las pruebas manuales se completaron exitosamente, sin presentar fallos en 
 
 Las pruebas unitarias fueron ejecutadas sobre el *flavor* `e2eDebug` mediante Gradle, con el siguiente comando:
 
+```
+./gradlew testE2eDebugUnitTest
+```
+
 **Resultado:**
 ```
 BUILD SUCCESSFUL in 5s

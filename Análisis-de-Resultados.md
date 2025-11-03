@@ -46,7 +46,7 @@ El archivo `index.html` presenta un resumen visual con los escenarios ejecutados
 
 ---
 
-🤖 Pruebas End-to-End (E2E) con Espresso
+## 🤖 Pruebas End-to-End (E2E) con Espresso
 
 Las pruebas E2E fueron implementadas con Espresso sobre el flavor e2eDebug, validando flujos completos de usuario y la integración entre vistas, ViewModels y adaptadores.
 
@@ -66,9 +66,6 @@ Comprueba que la pantalla de detalle muestre el título "Mock Album 1" y los cam
 Resultados:
 
 ✅ Todas las pruebas E2E pasaron exitosamente.
-
-<p align="center"> <img alt="Ejecución de prueba E2E con Espresso" src="https://github.com/user-attachments/assets/e2e-espresso-demo.gif" width="700"> </p>
-
 <img alt="image" src="https://github.com/user-attachments/assets/d0f633ef-4666-4385-831b-982baf526e9d" />
 
 ## 🤖 Pruebas End-to-End (Kraken)

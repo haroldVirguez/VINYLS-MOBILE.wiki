@@ -43,7 +43,9 @@ app/build/reports/tests/testE2eDebugUnitTest/index.html
 El archivo `index.html` presenta un resumen visual con los escenarios ejecutados y tiempos de respuesta.
 
 <img alt="Screenshot 2025-11-02 at 6 07 21 PM" src="https://github.com/user-attachments/assets/12342c54-3065-4736-b31a-e19796b53027" />
+
 ---
+
 🤖 Pruebas End-to-End (E2E) con Espresso
 
 Las pruebas E2E fueron implementadas con Espresso sobre el flavor e2eDebug, validando flujos completos de usuario y la integración entre vistas, ViewModels y adaptadores.
@@ -67,7 +69,7 @@ Resultados:
 
 <p align="center"> <img alt="Ejecución de prueba E2E con Espresso" src="https://github.com/user-attachments/assets/e2e-espresso-demo.gif" width="700"> </p>
 
-<img width="1918" height="661" alt="image" src="https://github.com/user-attachments/assets/d0f633ef-4666-4385-831b-982baf526e9d" />
+<img alt="image" src="https://github.com/user-attachments/assets/d0f633ef-4666-4385-831b-982baf526e9d" />
 
 ## 🤖 Pruebas End-to-End (Kraken)
 

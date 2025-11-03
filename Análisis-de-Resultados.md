@@ -66,7 +66,10 @@ Comprueba que la pantalla de detalle muestre el título "Mock Album 1" y los cam
 Resultados:
 
 ✅ Todas las pruebas E2E pasaron exitosamente.
+
 <img alt="image" src="https://github.com/user-attachments/assets/d0f633ef-4666-4385-831b-982baf526e9d" />
+
+---
 
 ## 🤖 Pruebas End-to-End (Kraken)
 

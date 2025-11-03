@@ -19,7 +19,8 @@ Todas las pruebas manuales se completaron exitosamente, sin presentar fallos en 
 
 ## 🧪 Pruebas Unitarias (JUnit)
 
-Las pruebas unitarias fueron ejecutadas sobre el *flavor* `e2eDebug` mediante Gradle, con el siguiente comando:
+Las pruebas unitarias se ejecutaron sobre el flavor e2eDebug mediante Gradle.
+Su objetivo es validar la lógica interna y la correcta integración entre los componentes del patrón MVVM, sin depender del backend ni de servicios externos.
 
 ```
 ./gradlew testE2eDebugUnitTest

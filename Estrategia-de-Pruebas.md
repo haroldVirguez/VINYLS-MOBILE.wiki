@@ -171,7 +171,7 @@ La estrategia prioriza la automatización, complementada con pruebas manuales in
 | Pruebas E2E automatizadas (Kraken) | Fernando Parra | 2 días | Kraken | OBJ01, OBJ02, OBJ03, OBJ04 |
 | Documentación y validación final | Todo el equipo | 1 día | GitHub / Wiki | OBJ03, OBJ04 |
 
-<img alt="diagrama-gantt drawio" src="https://github.com/user-attachments/assets/02a60d28-5856-45ff-bf44-06df88d1b6c4" />
+<img alt="diagrama-gantt-2" src="https://github.com/user-attachments/assets/b6950d7e-1697-4d9d-9aa9-fa8daf0513d5" />
 
 > **Resumen:**  
 > - **Días 1–2:** pruebas manuales y unitarias (Daniel, Harold)  

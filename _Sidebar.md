@@ -14,7 +14,7 @@
 - [Estrategia de Pruebas](Estrategia-de-Pruebas)
 - [Análisis de Resultados](Análisis-de-Resultados)
 - [Arquitectura](Arquitectura)
-
+- [Retrospectiva](Retrospectiva-SP1)
 ## [Sprint 2](Sprint-2)
 
 ## [Sprint 3](Sprint-3)

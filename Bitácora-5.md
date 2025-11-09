@@ -60,5 +60,5 @@
 ---
 
 ## 📅 Próxima reunión
-**Fecha tentativa:** 16 de Noviembre de 2025  
+**Fecha tentativa:** 11 de Noviembre de 2025  
 **Objetivo:** Cierre del Sprint 2 y revisión de evaluación final  

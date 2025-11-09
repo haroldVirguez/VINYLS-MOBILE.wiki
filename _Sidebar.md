@@ -15,6 +15,11 @@
 - [Análisis de Resultados](Análisis-de-Resultados)
 - [Arquitectura](Arquitectura)
 - [Retrospectiva](Retrospectiva-SP1)
+
 ## [Sprint 2](Sprint-2)
+- [Estrategia de Pruebas](Estrategia-de-Pruebas-2)
+- [Análisis de Resultados](Análisis-de-Resultados-2)
+- [Arquitectura](Arquitectura)
+- [Retrospectiva](Retrospectiva-SP2)
 
 ## [Sprint 3](Sprint-3)

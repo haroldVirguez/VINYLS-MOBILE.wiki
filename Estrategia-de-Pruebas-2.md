@@ -79,7 +79,7 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
 ## 2.2. Cambios previstos frente al Sprint 1
 
 - **Cobertura funcional extendida:**  
-  Se incorporarán las HU03 (Listado de artistas), HU04 (Detalle de artista) y HU05 (Listado de coleccionistas), las cuales serán validadas mediante pruebas manuales, unitarias y E2E.
+  Se incorporarán las HU03 (Listado de artistas), HU07 (Creación de premios) y HU08 (Asociación de premios a artistas), las cuales serán validadas mediante pruebas manuales, unitarias y E2E.
 
 - **Pruebas de rendimiento y perfilamiento:**  
   Se realizarán mediciones de **tiempo de carga**, **uso de memoria** y **fluidez de navegación**, utilizando el perfilador de Android Studio.  
@@ -115,8 +115,9 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
 La iteración de pruebas para el Sprint 1 tendrá una duración de 5 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint.  
 Durante este periodo se realizarán las siguientes actividades:
 
-- **2 días:** Implementación y ejecución de **pruebas manuales** 
+- **1 día:** Implementación y ejecución de **pruebas manuales** 
 - **2 días:** Diseño y ejecución de **pruebas E2E automatizadas**.  
+- **2 días** Perfilamiento y análisis de **rendimiento**.
 - **1 día:** **Documentación y consolidación de resultados.**
 
 El tiempo total estimado es de **20 horas** de trabajo distribuido entre los cuatro integrantes encargados de las pruebas.
@@ -172,7 +173,7 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 
 | **TNT ID** | **Técnica** | **Nivel** | **Tipo** | **Objetivo(s)** | **Justificación** |
 |-------------|-------------|-----------|-----------|-----------------|-------------------|
-| **TNT01** | Prueba manual exploratoria | Sistema | Funcional, regresión | OBJ01, OBJ02, OBJ08 | Permitirá asegurar que las nuevas historias (HU03–HU05) funcionen correctamente y no afecten las funcionalidades existentes. |
+| **TNT01** | Prueba manual exploratoria | Sistema | Funcional, regresión | OBJ01, OBJ02, OBJ08 | Permitirá asegurar que las nuevas historias (HU03–HU07–HU08) funcionen correctamente y no afecten las funcionalidades existentes. |
 | **TNT02** | Pruebas unitarias ampliadas | Componente | Caja blanca | OBJ05, OBJ08 | Incrementará la cobertura en los ViewModels y Repositories de artistas y coleccionistas. |
 | **TNT03** | Pruebas automatizadas de interfaz (Espresso) | Sistema | UI, regresión | OBJ02, OBJ05, OBJ08 | Validará la navegación y el renderizado correcto de datos entre vistas integradas. |
 | **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos principales, comprobando estabilidad e integración. |
@@ -187,7 +188,7 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 
 | **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
-| Pruebas manuales exploratorias sobre HU03–HU05 | Daniel Serna | 2 días | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
+| Pruebas manuales exploratorias sobre HU03–HU07–HU08 | Daniel Serna | 2 días | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
 | Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 2 días | JUnit | OBJ05, OBJ08 |
 | Pruebas automatizadas de interfaz (Espresso) | Jonatan Hernández | 2 días | Android Studio / Espresso | OBJ02, OBJ05, OBJ08 |
 | Pruebas E2E completas y regresión (Kraken) | Fernando Parra | 2 días | Kraken | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 |
@@ -198,9 +199,9 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 
 > **Resumen del cronograma de trabajo:**  
 > - **Días 1:** Pruebas manuales y unitarias (Daniel, Harold).  
-> - **Días 2:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
-> - **Día 3-4:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
-> - **Día 5:** Documentación final, consolidación de resultados y registro de issues.
+> - **Días 2-3:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
+> - **Día 4-5:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
+> - **Día 6:** Documentación final, consolidación de resultados y registro de issues.
 
 ---
 

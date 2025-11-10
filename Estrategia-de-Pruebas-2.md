@@ -198,9 +198,9 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 ---
 
 > **Resumen del cronograma de trabajo:**  
-> - **Días 1:** Pruebas manuales y unitarias (Daniel, Harold).  
+> - **Día 1:** Pruebas manuales y unitarias (Daniel, Harold).  
 > - **Días 2-3:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
-> - **Día 4-5:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
+> - **Días 4-5:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
 > - **Día 6:** Documentación final, consolidación de resultados y registro de issues.
 
 ---

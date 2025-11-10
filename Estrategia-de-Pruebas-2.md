@@ -13,7 +13,7 @@
 
 ### 1.1. Nombre de la Aplicación: **Spinify**
 
-### 1.2. Versión: **4.0** 
+### 1.2. Versión: **3.0** 
 
 ---
 

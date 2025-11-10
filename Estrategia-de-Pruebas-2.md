@@ -79,7 +79,7 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
 ## 2.2. Cambios previstos frente al Sprint 1
 
 - **Cobertura funcional extendida:**  
-  Se incorporarán las HU03 (Listado de artistas), HU07 (Creación de premios) y HU08 (Asociación de premios a artistas), las cuales serán validadas mediante pruebas manuales, unitarias y E2E.
+  Se incorporarán las HU03 (Consultar listado de artistas), HU07 (Crear álbum) y HU08 (Asociar tracks con álbum), las cuales serán validadas mediante pruebas manuales, unitarias y E2E.
 
 - **Pruebas de rendimiento y perfilamiento:**  
   Se realizarán mediciones de **tiempo de carga**, **uso de memoria** y **fluidez de navegación**, utilizando el perfilador de Android Studio.  
@@ -96,16 +96,18 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
 
 ## 2.3. Objetivos
 
+Los siguientes objetivos guiarán la estrategia de pruebas del Sprint 2, enfocada en validar la integración del nuevo módulo (artistas), así como en medir el rendimiento y la estabilidad general de la aplicación.
+
 | **ID** | **Objetivo** |
 |---------|---------------|
-| **OBJ01** | Validar las funcionalidades implementadas correspondientes a las Historias de Usuario HU01 (Consultar catálogo de álbumes) y HU02 (Consultar detalle de álbum), asegurando que cumplan los criterios de aceptación definidos. |
+| **OBJ01** | Validar las funcionalidades implementadas correspondientes a las Historias de Usuario HU03 (Consultar listado de artistas), HU07 (Crear álbum) y HU08 (Asociar tracks con álbum), asegurando que cumplan los criterios de aceptación definidos. |
 | **OBJ02** | Detectar errores funcionales y de interfaz mediante pruebas manuales, automatizadas de interfaz y E2E, garantizando la correcta interacción entre la *View*, el *ViewModel* y el consumo del servicio remoto. |
 | **OBJ03** | Registrar y documentar los hallazgos encontrados durante las pruebas, incluyendo evidencias, pasos de reproducción y clasificación del tipo de defecto. |
 | **OBJ04** | Asegurar la estabilidad de la aplicación en dispositivos físicos y emuladores Android con versiones iguales o superiores a Android Lollipop. |
 | **OBJ05** | Validar la lógica de negocio y el manejo de datos mediante pruebas unitarias en las capas *ViewModel* y *Repository*, garantizando la consistencia de los resultados esperados sin depender de la interfaz de usuario. |
 | **OBJ06** | Evaluar el rendimiento de la aplicación en escenarios reales midiendo consumo de CPU, memoria y tiempos de respuesta. |
 | **OBJ07** | Verificar la estabilidad del release final en dispositivos físicos y emuladores. |
-| **OBJ08** | Validar la interacción entre los módulos de álbumes, artistas y coleccionistas. |
+| **OBJ08** | Validar la interacción entre los módulos de álbumes y artistas. |
 | **OBJ09** | Documentar los resultados del perfilamiento y registrar los hallazgos como issues en el repositorio. |
 
 ---
@@ -176,7 +178,7 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 | **TNT01** | Prueba manual exploratoria | Sistema | Funcional, regresión | OBJ01, OBJ02, OBJ08 | Permitirá asegurar que las nuevas historias (HU03–HU07–HU08) funcionen correctamente y no afecten las funcionalidades existentes. |
 | **TNT02** | Pruebas unitarias ampliadas | Componente | Caja blanca | OBJ05, OBJ08 | Incrementará la cobertura en los ViewModels y Repositories de artistas y coleccionistas. |
 | **TNT03** | Pruebas automatizadas de interfaz (Espresso) | Sistema | UI, regresión | OBJ02, OBJ05, OBJ08 | Validará la navegación y el renderizado correcto de datos entre vistas integradas. |
-| **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos principales, comprobando estabilidad e integración. |
+| **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ01, OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos de artistas y álbumes, comprobando estabilidad e integración de creación y asociación de tracks. |
 | **TNT05** | Pruebas de desempeño y perfilamiento | Sistema | No funcional, rendimiento | OBJ06, OBJ09 | Permitirá identificar posibles cuellos de botella y oportunidades de optimización en la interfaz y el consumo de recursos. |
 
 ---
@@ -188,8 +190,8 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 
 | **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
-| Pruebas manuales exploratorias sobre HU03–HU07–HU08 | Daniel Serna | 2 días | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
-| Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 2 días | JUnit | OBJ05, OBJ08 |
+| Pruebas manuales exploratorias sobre HU03–HU07–HU08 | Daniel Serna | 1 día | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
+| Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 1 día | JUnit | OBJ05, OBJ08 |
 | Pruebas automatizadas de interfaz (Espresso) | Jonatan Hernández | 2 días | Android Studio / Espresso | OBJ02, OBJ05, OBJ08 |
 | Pruebas E2E completas y regresión (Kraken) | Fernando Parra | 2 días | Kraken | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 |
 | Pruebas de rendimiento y perfilamiento | Daniel Serna / Fernando Parra | 1 día | Android Profiler / ADB / GitHub Wiki | OBJ06, OBJ09 |

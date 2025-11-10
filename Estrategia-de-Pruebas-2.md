@@ -74,8 +74,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 ## 2.1. Actualización general
 
 Durante el Sprint 2, el equipo **ampliará la cobertura de pruebas** para incluir nuevas historias de usuario, validación de micro-optimizaciones y análisis de desempeño.  
-El enfoque principal será **consolidar la calidad del producto** antes del release final, garantizando estabilidad, rendimiento y cumplimiento de los criterios de evaluación del curso.
-
+El enfoque principal será **consolidar la calidad del producto** antes del release final, garantizando estabilidad y rendimiento.
 
 ## 2.2. Cambios previstos frente al Sprint 1
 
@@ -90,12 +89,8 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
   Se ampliarán los escenarios E2E con **Kraken**, abarcando flujos entre los módulos de álbumes, artistas y coleccionistas.  
   Se verificarán nuevos casos de estabilidad y manejo de errores en la navegación continua.
 
-- **Integración con SonarQube y GitHub Actions:**  
-  Se reforzará la verificación de calidad del código, cobertura de pruebas unitarias y duplicación.  
-  Cada push generará un reporte automático que complementará la estrategia de calidad.
-
 - **Validación de release y APK:**  
-  Se ejecutarán pruebas de instalación y funcionamiento sobre el **APK etiquetado como release**, comprobando su compatibilidad desde Android L (5.0) en adelante.
+  Se ejecutarán pruebas de instalación y funcionamiento sobre el **APK**, comprobando su compatibilidad desde Android L (5.0) en adelante.
 
 ---
 
@@ -193,7 +188,7 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 | **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
 | Pruebas manuales exploratorias sobre HU03–HU05 | Daniel Serna | 2 días | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
-| Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 2 días | JUnit / Mockito / SonarQube | OBJ05, OBJ08 |
+| Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 2 días | JUnit | OBJ05, OBJ08 |
 | Pruebas automatizadas de interfaz (Espresso) | Jonatan Hernández | 2 días | Android Studio / Espresso | OBJ02, OBJ05, OBJ08 |
 | Pruebas E2E completas y regresión (Kraken) | Fernando Parra | 2 días | Kraken | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 |
 | Pruebas de rendimiento y perfilamiento | Daniel Serna / Fernando Parra | 1 día | Android Profiler / ADB / GitHub Wiki | OBJ06, OBJ09 |
@@ -202,14 +197,14 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 ---
 
 > **Resumen del cronograma de trabajo:**  
-> - **Días 1–2:** Pruebas manuales y unitarias (Daniel, Harold).  
-> - **Días 3–4:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
-> - **Día 5:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
-> - **Día 6:** Documentación final, consolidación de resultados y registro de issues.
+> - **Días 1:** Pruebas manuales y unitarias (Daniel, Harold).  
+> - **Días 2:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
+> - **Día 3-4:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
+> - **Día 5:** Documentación final, consolidación de resultados y registro de issues.
 
 ---
 
 ## 3. Conclusión
 
 La estrategia de pruebas del Sprint 2 **ampliará el alcance** de validación funcional y de calidad, integrando aspectos de **rendimiento, estabilidad y documentación técnica**.  
-De esta manera, el equipo garantizará que **Spinify** cumpla con los estándares de calidad esperados y con los criterios de evaluación establecidos para la entrega final.
+De esta manera, se garantizará que **Spinify** cumpla con los estándares de calidad esperados.

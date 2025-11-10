@@ -96,7 +96,7 @@ El enfoque principal será **consolidar la calidad del producto** antes del rele
 
 ## 2.3. Objetivos
 
-Los siguientes objetivos guiarán la estrategia de pruebas del Sprint 2, enfocada en validar la integración del nuevo módulo (artistas), así como en medir el rendimiento y la estabilidad general de la aplicación.
+Los siguientes objetivos guiarán la estrategia de pruebas del Sprint 2, enfocada en validar la integración de los nuevos módulos de artistas y álbumes, así como en medir el rendimiento y la estabilidad general de la aplicación.
 
 | **ID** | **Objetivo** |
 |---------|---------------|
@@ -107,15 +107,14 @@ Los siguientes objetivos guiarán la estrategia de pruebas del Sprint 2, enfocad
 | **OBJ05** | Validar la lógica de negocio y el manejo de datos mediante pruebas unitarias en las capas *ViewModel* y *Repository*, garantizando la consistencia de los resultados esperados sin depender de la interfaz de usuario. |
 | **OBJ06** | Evaluar el rendimiento de la aplicación en escenarios reales midiendo consumo de CPU, memoria y tiempos de respuesta. |
 | **OBJ07** | Verificar la estabilidad del release final en dispositivos físicos y emuladores. |
-| **OBJ08** | Validar la interacción entre los módulos de álbumes y artistas. |
+| **OBJ08** | Validar la interacción entre los módulos de álbumes, artistas y tracks, asegurando la correcta creación y asociación dentro de la aplicación. |
 | **OBJ09** | Documentar los resultados del perfilamiento y registrar los hallazgos como issues en el repositorio. |
 
 ---
 
 ### 2.4. Duración de la Iteración de Pruebas
 
-La iteración de pruebas para el Sprint 1 tendrá una duración de 5 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint.  
-Durante este periodo se realizarán las siguientes actividades:
+La iteración de pruebas para el Sprint 4 tendrá una duración de 6 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint. Durante este periodo se realizarán las siguientes actividades:
 
 - **1 día:** Implementación y ejecución de **pruebas manuales** 
 - **2 días:** Diseño y ejecución de **pruebas E2E automatizadas**.  
@@ -176,9 +175,9 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 | **TNT ID** | **Técnica** | **Nivel** | **Tipo** | **Objetivo(s)** | **Justificación** |
 |-------------|-------------|-----------|-----------|-----------------|-------------------|
 | **TNT01** | Prueba manual exploratoria | Sistema | Funcional, regresión | OBJ01, OBJ02, OBJ08 | Permitirá asegurar que las nuevas historias (HU03–HU07–HU08) funcionen correctamente y no afecten las funcionalidades existentes. |
-| **TNT02** | Pruebas unitarias ampliadas | Componente | Caja blanca | OBJ05, OBJ08 | Incrementará la cobertura en los ViewModels y Repositories de artistas y coleccionistas. |
+| **TNT02** | Pruebas unitarias ampliadas | Componente | Caja blanca | OBJ05, OBJ08 | Incrementará la cobertura en los ViewModels y Repositories de artistas y álbumes. |
 | **TNT03** | Pruebas automatizadas de interfaz (Espresso) | Sistema | UI, regresión | OBJ02, OBJ05, OBJ08 | Validará la navegación y el renderizado correcto de datos entre vistas integradas. |
-| **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ01, OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos de artistas y álbumes, comprobando estabilidad e integración de creación y asociación de tracks. |
+| **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ01, OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos de artistas y álbumes, comprobando la estabilidad del flujo de creación y asociación de tracks. |
 | **TNT05** | Pruebas de desempeño y perfilamiento | Sistema | No funcional, rendimiento | OBJ06, OBJ09 | Permitirá identificar posibles cuellos de botella y oportunidades de optimización en la interfaz y el consumo de recursos. |
 
 ---

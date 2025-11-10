@@ -1,4 +1,4 @@
-## Integrantes
+## Integrantes Equipo 3
 | Apellidos | Nombres  | Email Uniandes             | Usuario GitHub |
 |-----------|-----------|---------------------------|----------------|
 | Parra     | Fernando  | f.parrav@uniandes.edu.co  | [ferparrav7](https://github.com/ferparrav7) |

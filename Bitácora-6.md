@@ -39,7 +39,7 @@
 
 ---
 
-## 🚀 Plan para la Semana 6
+## 🚀 Plan para la Semana 7 y 8
 
 - Avanzar en los criterios de evaluación del sprint.  
 - Subir la **documentación técnica final** (wiki, README y evidencias de pruebas).  

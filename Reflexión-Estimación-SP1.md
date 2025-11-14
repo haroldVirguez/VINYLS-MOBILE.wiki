@@ -1,4 +1,4 @@
-# Reflexión de Estimación de la Planificación: Sprint 0 → Sprint 1 → Sprint 2
+# Reflexión de la Planificación: Sprint 0 → Sprint 1 → Sprint 2
 
 Durante el **Sprint 0**, se realizó una estimación inicial basada en:
 - Historias de usuario con **puntos Fibonacci**

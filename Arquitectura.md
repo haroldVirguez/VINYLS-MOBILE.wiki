@@ -11,7 +11,8 @@
 
 ### Diagrama de Arquitectura
 
-<img alt="image" src="https://github.com/user-attachments/assets/e12bcc43-8a93-4385-8d7b-600134372429" />
+<img width="1061" height="541" alt="Vinyls-Página-5" src="https://github.com/user-attachments/assets/1e84cffa-5585-4450-b05b-81a767503644" />
+
 
 ### Diagrama de GUI
 

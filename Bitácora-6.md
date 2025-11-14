@@ -43,8 +43,9 @@
 
 - Avanzar en los criterios de evaluación del sprint.  
 - Subir la **documentación técnica final** (wiki, README y evidencias de pruebas).  
-- Realizar pruebas cruzadas en dispositivos físicos.  
-- Preparar el **informe de resultados de pruebas** y el **video demostrativo** del funcionamiento final de la aplicación.  
+- Documentar resultados de perfilamiento en la wiki.
+- Consolidar estrategia TNT y pruebas E2E.
+- Aplicar optimizaciones finales por HU y garantizar responsividad en dispositivos reales.
 
 ---
 

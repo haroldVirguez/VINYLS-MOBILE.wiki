@@ -15,22 +15,18 @@
 ## 🧩 Temas tratados
 
 ### 1. Revisión de desempeño y manejo de recursos
+
 - Se repasaron los conceptos de la semana 6 relacionados con ANRs, memory bloats y energy leaks, destacando la necesidad de evitar tareas pesadas en el main thread.
 - Se acordó reforzar el uso de corrutinas, liberar recursos en los callbacks adecuados y optimizar el manejo de imágenes, referencias y ciclos de vida para reducir consumo de memoria y batería.
 - Se estableció que todas las HU implementadas deben evidenciar buenas prácticas de desempeño según lo visto en clase.
 
 ---
 
-### 2. Discusión sobre criterios de evaluación del Sprint
+### 2. Estrategia de pruebas y perfilamiento
 
-- Se revisaron los **criterios de evaluación** para garantizar el cumplimiento completo antes del cierre del sprint.  
-- Se confirmó la **publicación del APK** y la **etiqueta release** en el repositorio.  
-- Se validó el uso correcto del **flujo GitFlow** y la contribución de todos los integrantes.  
-- Se verificó que la **wiki** incluya el diseño arquitectónico, estrategia de pruebas, micro-optimizaciones y reporte de perfilamiento.  
-- Se aseguró la **coherencia entre el código y la arquitectura** implementada.  
-- Se comprobó la ejecución exitosa de las **pruebas unitarias y E2E (Kraken/Espresso)**.  
-- Se acordó **registrar los resultados y errores como issues** dentro del repositorio.  
-- Se confirmó la **estabilidad de la app** en dispositivos Android desde la versión **Lollipop (5.0)**. 
+- Se revisó TNT y se acordó mantener una estrategia basada en la pirámide de automatización, priorizando pruebas de unidad y complementando con integración y E2E.
+- El equipo definió el plan de perfilamiento en 3 dispositivos físicos, capturando métricas de CPU, memoria y tiempos de respuesta para documentarlas en la wiki.
+- Se acordó avanzar en la documentación de la estrategia de pruebas y micro-optimizaciones para la entrega del sprint.
 
 ---
 

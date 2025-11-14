@@ -14,7 +14,7 @@
 
 ## 🧩 Temas tratados
 
-### 1. Avances del Sprint y estado general del proyecto
+### 1. Revisión de desempeño y manejo de recursos
 - Se revisó el progreso alcanzado en los módulos implementados durante la semana, destacando la estabilidad de la aplicación y el cumplimiento de las historias de usuario previstas.  
 - Se verificó la correcta ejecución de las **pruebas E2E** con Kraken y la cobertura alcanzada por las **pruebas unitarias** con JUnit y Espresso.  
 - Se consolidó la integración del flujo entre pantallas, manteniendo la coherencia del patrón **MVVM** y garantizando la comunicación con la **API REST**.  

@@ -32,10 +32,10 @@
 
 ## ✅ Compromisos
 
-- **Fernando Parra:** Revisión del flujo de pruebas E2E y documentación del perfilamiento.  
-- **Daniel Serna:** Actualización de la wiki con micro-optimizaciones y resultados de SonarQube.  
-- **Jonatan Hernández:** Validación de la versión release y actualización del APK en el repositorio.  
-- **Harold Virguez:** Mantenimiento de pruebas unitarias y verificación de la estrategia de calidad general.  
+- **Fernando Parra:** Reforzar prevención de ANRs en flujos críticos.
+- **Daniel Serna:** Ejecutar perfilamientos físicos y consolidar métricas.
+- **Jonatan Hernández:** Verificar hilos y memoria en las HU implementadas.
+- **Harold Virguez:** Registrar micro-optimizaciones y mejoras de desempeño.
 
 ---
 

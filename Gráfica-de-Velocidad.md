@@ -13,4 +13,4 @@ En conclusión:
 
 El equipo continúa con una estimación estable y confiable para afrontar el Sprint 2 bajo el mismo modelo de cálculo.
 
-<img alt="chart" src="https://github.com/user-attachments/assets/0101d98b-d335-4309-b583-d05d00433c57" />
+<img alt="image" src="https://github.com/user-attachments/assets/2881afd9-962f-4739-bfd5-e6228ef40314" />

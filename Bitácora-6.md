@@ -1,7 +1,7 @@
-# 🗓️ Bitácora de la Quinta Reunión del Equipo de Desarrollo
+# 🗓️ Bitácora de la SextaReunión del Equipo de Desarrollo
 
-**Fecha:** 6 de Noviembre de 2025  
-**Hora:** 4:05 p.m.  
+**Fecha:** 11 de Noviembre de 2025  
+**Hora:** 7:09 p.m.  
 **Lugar:** Reunión virtual (Slack)  
 
 **Asistentes:**  

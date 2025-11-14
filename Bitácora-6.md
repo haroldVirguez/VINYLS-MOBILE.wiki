@@ -15,10 +15,9 @@
 ## 🧩 Temas tratados
 
 ### 1. Revisión de desempeño y manejo de recursos
-- Se revisó el progreso alcanzado en los módulos implementados durante la semana, destacando la estabilidad de la aplicación y el cumplimiento de las historias de usuario previstas.  
-- Se verificó la correcta ejecución de las **pruebas E2E** con Kraken y la cobertura alcanzada por las **pruebas unitarias** con JUnit y Espresso.  
-- Se consolidó la integración del flujo entre pantallas, manteniendo la coherencia del patrón **MVVM** y garantizando la comunicación con la **API REST**.  
-- Se validaron los **últimos commits** en la rama principal, verificando que la versión etiquetada como **release** esté disponible en el repositorio junto con el **APK**.  
+- Se repasaron los conceptos de la semana 6 relacionados con ANRs, memory bloats y energy leaks, destacando la necesidad de evitar tareas pesadas en el main thread.
+- Se acordó reforzar el uso de corrutinas, liberar recursos en los callbacks adecuados y optimizar el manejo de imágenes, referencias y ciclos de vida para reducir consumo de memoria y batería.
+- Se estableció que todas las HU implementadas deben evidenciar buenas prácticas de desempeño según lo visto en clase.
 
 ---
 

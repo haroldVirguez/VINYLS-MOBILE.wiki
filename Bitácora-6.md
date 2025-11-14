@@ -1,4 +1,4 @@
-# 🗓️ Bitácora de la SextaReunión del Equipo de Desarrollo
+# 🗓️ Bitácora de la Sexta Reunión del Equipo de Desarrollo
 
 **Fecha:** 11 de Noviembre de 2025  
 **Hora:** 7:09 p.m.  

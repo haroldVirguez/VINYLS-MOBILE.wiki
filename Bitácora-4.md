@@ -14,7 +14,7 @@
 
 ## 🧩 Temas tratados
 
-### 1. Enfoque de desempeño y manejo eficiente de recursos
+### 1. Avances generales del desarrollo
 
 - Se revisaron los avances realizados durante la semana anterior, confirmando la correcta integración de los módulos implementados y la estabilidad general de la aplicación.
 

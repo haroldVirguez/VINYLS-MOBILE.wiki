@@ -23,5 +23,6 @@
 - [Análisis de Resultados](Análisis-de-Resultados-2)
 - [Arquitectura](Arquitectura)
 - [Retrospectiva](Retrospectiva-SP2)
+- [Micro-optimizaciones](Micro-optimizaciones)
 
 ## [Sprint 3](Sprint-3)

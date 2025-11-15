@@ -24,6 +24,6 @@
 - [Arquitectura](Arquitectura)
 - [Retrospectiva](Retrospectiva-SP2)
 - [Micro-optimizaciones](Micro-optimizaciones)
-- [Prevencion de ANR](Prevención de ANR)
+- [Prevencion de ANR](Prevencion de ANR)
 
 ## [Sprint 3](Sprint-3)

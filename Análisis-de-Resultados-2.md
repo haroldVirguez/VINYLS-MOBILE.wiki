@@ -17,8 +17,8 @@ Las pruebas manuales exploratorias se realizaron sobre:
 - **HU08:** Asociar tracks con álbum  
 
 ### ✔️ Validaciones realizadas
-- Flujo de navegación entre módulos (álbumes → artistas → coleccionistas).  
-- Renderizado de catálogos completos (álbumes, artistas y coleccionistas).  
+- Flujo de navegación entre módulos (álbumes y artistas).  
+- Renderizado de catálogos completos (álbumes y artistas).  
 - Creación correcta de álbumes con datos persistidos.  
 - Asociación de tracks en álbumes recién creados.  
 - Actualización en tiempo real de listas tras operaciones de escritura.  

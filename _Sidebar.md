@@ -17,6 +17,7 @@
 - [Retrospectiva](Retrospectiva-SP1)
 - [Reflexión Estimación SP1](Reflexión-Estimación-SP1)
 - [Gráfica de Velocidad](Gráfica-de-Velocidad)
+- [Desempeño](Desempeño)
 
 ## [Sprint 2](Sprint-2)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas-2)

@@ -176,24 +176,22 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 |-------------|-------------|-----------|-----------|-----------------|-------------------|
 | **TNT01** | Prueba manual exploratoria | Sistema | Funcional, regresión | OBJ01, OBJ02, OBJ08 | Permitirá asegurar que las nuevas historias (HU03–HU07–HU08) funcionen correctamente y no afecten las funcionalidades existentes. |
 | **TNT02** | Pruebas unitarias ampliadas | Componente | Caja blanca | OBJ05, OBJ08 | Incrementará la cobertura en los ViewModels y Repositories de artistas y álbumes. |
-| **TNT03** | Pruebas automatizadas de interfaz (Espresso) | Sistema | UI, regresión | OBJ02, OBJ05, OBJ08 | Validará la navegación y el renderizado correcto de datos entre vistas integradas. |
-| **TNT04** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ01, OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos de artistas y álbumes, comprobando la estabilidad del flujo de creación y asociación de tracks. |
-| **TNT05** | Pruebas de desempeño y perfilamiento | Sistema | No funcional, rendimiento | OBJ06, OBJ09 | Permitirá identificar posibles cuellos de botella y oportunidades de optimización en la interfaz y el consumo de recursos. |
+| **TNT03** | Pruebas E2E con Kraken | Sistema | E2E, flujo completo | OBJ01, OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 | Simulará la interacción integral del usuario entre los módulos de artistas y álbumes, comprobando la estabilidad del flujo de creación y asociación de tracks. |
+| **TNT04** | Pruebas de desempeño y perfilamiento | Sistema | No funcional, rendimiento | OBJ06, OBJ09 | Permitirá identificar posibles cuellos de botella y oportunidades de optimización en la interfaz y el consumo de recursos. |
 
 ---
 
 ### 2.7. Distribución de Esfuerzo y Responsabilidades – Sprint 2
 
-El esfuerzo de pruebas se concentrará en los **últimos 6 días del Sprint 2**, ampliando la planificación anterior para incluir validaciones de rendimiento y estabilidad.  
+El esfuerzo de pruebas se concentrará en los **últimos 5 días del Sprint 2**, manteniendo la planificación anterior pero incluyendo validaciones de rendimiento y estabilidad.  
 La estrategia seguirá priorizando la automatización, pero ahora incorporará pruebas de **perfilamiento**, **regresión funcional** y **verificación del release final**.
 
 | **Actividad** | **Responsable principal** | **Duración estimada** | **Herramienta** | **Objetivo asociado** |
 |----------------|----------------------------|------------------------|------------------|-----------------------|
-| Pruebas manuales exploratorias sobre HU03–HU07–HU08 | Daniel Serna | 1 día | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
+| Pruebas manuales exploratorias sobre HU03–HU07–HU08 | Jonatan Hernández | 1 día | Dispositivo físico / Emulador | OBJ01, OBJ02, OBJ08 |
 | Pruebas unitarias ampliadas (ViewModel y Repository de artistas y coleccionistas) | Harold Virgüez | 1 día | JUnit | OBJ05, OBJ08 |
-| Pruebas automatizadas de interfaz (Espresso) | Jonatan Hernández | 2 días | Android Studio / Espresso | OBJ02, OBJ05, OBJ08 |
 | Pruebas E2E completas y regresión (Kraken) | Fernando Parra | 2 días | Kraken | OBJ02, OBJ03, OBJ04, OBJ07, OBJ08 |
-| Pruebas de rendimiento y perfilamiento | Daniel Serna / Fernando Parra | 1 día | Android Profiler / ADB / GitHub Wiki | OBJ06, OBJ09 |
+| Pruebas de rendimiento y perfilamiento | Daniel Serna | 1 día | Android Profiler / ADB / GitHub Wiki | OBJ06, OBJ09 |
 | Documentación final de resultados y issues | Todo el equipo | 1 día | GitHub / Wiki / Markdown | OBJ03, OBJ09 |
 
 ---
@@ -201,8 +199,8 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 > **Resumen del cronograma de trabajo:**  
 > - **Día 1:** Pruebas manuales y unitarias (Daniel, Harold).  
 > - **Días 2-3:** Pruebas automatizadas de interfaz y E2E (Jonatan, Fernando).  
-> - **Días 4-5:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
-> - **Día 6:** Documentación final, consolidación de resultados y registro de issues.
+> - **Días 4:** Perfilamiento y análisis de rendimiento (Daniel, Fernando).  
+> - **Día 5:** Documentación final, consolidación de resultados y registro de issues.
 
 ---
 

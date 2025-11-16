@@ -57,7 +57,8 @@ BUILD SUCCESSFUL
 
 Los resultados se encuentran en:
 ```
-Finder: app/build/reports/tests/testE2eDebugUnitTest/index.html
+Finder/File Explorer: 
+app/build/reports/tests/testE2eDebugUnitTest/index.html
 ```
 <img alt="Screenshot 2025-11-16 at 4 31 47 PM" src="https://github.com/user-attachments/assets/30efae7d-cc1f-4d08-8e20-4261a76a578f" />
 

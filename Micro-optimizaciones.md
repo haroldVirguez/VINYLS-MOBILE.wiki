@@ -43,4 +43,4 @@ Donde se identifican 2 warnings pendientes de solución.
 - `MusiciansAdapter.kt` — 1 warning
 
 "Invalidating All RecyclerView Data" aparece cuando el adaptador invalida toda la lista (por ejemplo con notifyDataSetChanged() o reasignando la lista sin diff). Esto fuerza rebinds completos, pierde animaciones y genera trabajo extra en la GPU/CPU — visible en listas grandes o scrolleos frecuentes como jank y alto consumo de CPU. En este panorama operaciones completas provocan múltiples layout/measures y repintados (overdraw si además hay vistas superpuestas). Es un antipatrón en RecyclerView donde se dispone de actualizaciones incrementales.
-Se estan validando soluciones pertinentes para mejorar este aspecto.
+Se realizo una refactorización de  `AlbumsAdapter` y `MusiciansAdapter` para usar `ListAdapter` con `DiffUtil` para actualizaciones de listas más eficientes y reemplaza el uso de la biblioteca de carga de imágenes Glide con la carga manual de imágenes mediante corrutinas y `BitmapFactory`. Además, elimina recursos de dimensiones no utilizados.

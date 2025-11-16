@@ -94,7 +94,7 @@ e2e-kraken/reports/index.html
 
 ---
 
-## 1.4. Resultados de Rendimiento y Micro‑Optimizaciones (TNT05)
+## 1.4. Resultados de Rendimiento y Micro‑Optimizaciones (TNT04)
 
 Durante el Sprint 2 se aplicaron mejoras orientadas al rendimiento de la aplicación, alineadas con OBJ06 y OBJ09.
 

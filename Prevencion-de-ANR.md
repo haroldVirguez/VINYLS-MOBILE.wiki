@@ -15,20 +15,19 @@ Evaluar y mitigar riesgos de ANR (Application Not Responding) mediante la ejecuc
 
 ## Resultados obtenidos  
 En cada ejecución, Firebase Test Lab genera un conjunto completo de artefactos que permiten un análisis profundo:
-<img width="1634" height="903" alt="Captura de pantalla 2025-11-15 140923" src="https://github.com/user-attachments/assets/a63f27c3-d8fc-4a14-b0be-633a48060963" />
+<img alt="Captura de pantalla 2025-11-15 140923" src="https://github.com/user-attachments/assets/a63f27c3-d8fc-4a14-b0be-633a48060963" />
 
 ## Grafico de rastreo
 
-<img width="858" height="838" alt="image" src="https://github.com/user-attachments/assets/031223d2-5ffb-471a-a3ac-b9bd40fad2c1" />
+<img alt="image" src="https://github.com/user-attachments/assets/031223d2-5ffb-471a-a3ac-b9bd40fad2c1" />
 
 ## Capturas de pantalla
 
-<img width="1257" height="894" alt="image" src="https://github.com/user-attachments/assets/bf1506c7-3174-47cd-80fb-f6890ccf1bb6" />
+<img alt="image" src="https://github.com/user-attachments/assets/bf1506c7-3174-47cd-80fb-f6890ccf1bb6" />
 
 ## Video
 
 https://github.com/user-attachments/assets/98a29496-58b1-4db9-a127-9fd535cbcd03
-
 
 
 ## Resumen de la prueba de rastreo
@@ -44,7 +43,7 @@ Durante este período, el sistema automatizado registró:
 En conjunto, estos datos evidencian que el rastreo alcanzó una interacción profunda con la aplicación, aportando información útil para el análisis de rendimiento, navegación y posibles puntos de bloqueo.
 
 
-<img width="1036" height="901" alt="image" src="https://github.com/user-attachments/assets/8df6cafa-e41c-41f7-92f7-498504646246" />
+<img alt="image" src="https://github.com/user-attachments/assets/8df6cafa-e41c-41f7-92f7-498504646246" />
 
 ## Prueba de Rendimiento
 La prueba muestra un tiempo de visualización inicial rápido (1s 298ms) pero con actividad sostenida durante la sesión (≈5 min). Las interacciones del usuario (pulsaciones y desplazamientos) se registran en varios instantes iniciales y el perfil del sistema revela CPU con picos frecuentes y una memoria que crece de forma gradual en un patrón escalonado. El tráfico de red durante la prueba es prácticamente nulo. En conjunto, el comportamiento sugiere que la app arranca correctamente pero mantiene trabajo en segundo plano o realiza asignaciones recurrentes durante el uso, lo que puede afectar la fluidez en sesiones largas o en dispositivos de gama baja.

@@ -65,7 +65,7 @@ app/build/reports/tests/testE2eDebugUnitTest/index.html
 
 ---
 
-## 🤖 1.3. Pruebas End-to-End (Kraken) – TNT04
+## 🤖 1.3. Pruebas End-to-End (Kraken) – TNT03
 
 Las pruebas E2E se ejecutaron nuevamente sobre la versión actual de la aplicación, manteniendo los escenarios del Sprint 1 pero verificando su estabilidad tras la inclusión de HU03, HU07 y HU08.
 
@@ -94,11 +94,9 @@ e2e-kraken/reports/index.html
 
 ---
 
-# 2. Resultados de Rendimiento y Micro‑Optimizaciones (TNT05)
+## 1.4. Resultados de Rendimiento y Micro‑Optimizaciones (TNT05)
 
 Durante el Sprint 2 se aplicaron mejoras orientadas al rendimiento de la aplicación, alineadas con OBJ06 y OBJ09.
-
-## ⚙️ 2.1. Micro‑Optimizaciones Aplicadas
 
 ### 🔹 Optimización con **Glide**
 - Carga eficiente de imágenes  
@@ -134,7 +132,7 @@ Estas optimizaciones mejoraron notablemente la **fluidez**, el **tiempo de carga
 
 ---
 
-# 3. Registro de Errores
+# ⚠️ Registro de Errores
 
 Durante las pruebas del Sprint 2 **no se identificaron errores funcionales, estructurales ni de rendimiento críticos**.
 
@@ -175,4 +173,3 @@ En este sprint, se logró:
 - Consolidar un ciclo de pruebas ordenado, documentado y respaldado con evidencia  
 
 En conjunto, la calidad del producto **Spinify v4.0** refleja un avance significativo respecto al Sprint 1, alcanzando mayor complejidad técnica y funcional.
-

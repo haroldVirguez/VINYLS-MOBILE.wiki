@@ -42,5 +42,11 @@ Donde se identifican 2 warnings pendientes de solución.
 - `AlbumsAdapter.kt` — 1 warning
 - `MusiciansAdapter.kt` — 1 warning
 
-"Invalidating All RecyclerView Data" aparece cuando el adaptador invalida toda la lista (por ejemplo con notifyDataSetChanged() o reasignando la lista sin diff). Esto fuerza rebinds completos, pierde animaciones y genera trabajo extra en la GPU/CPU — visible en listas grandes o scrolleos frecuentes como jank y alto consumo de CPU. En este panorama operaciones completas provocan múltiples layout/measures y repintados (overdraw si además hay vistas superpuestas). Es un antipatrón en RecyclerView donde se dispone de actualizaciones incrementales.
-Se realizo una refactorización de  `AlbumsAdapter` y `MusiciansAdapter` para usar `ListAdapter` con `DiffUtil` para actualizaciones de listas más eficientes y reemplaza el uso de la biblioteca de carga de imágenes Glide con la carga manual de imágenes mediante corrutinas y `BitmapFactory`. Además, elimina recursos de dimensiones no utilizados.
+
+El mensaje **“Invalidating All RecyclerView Data”** aparece cuando el adaptador invalida toda la lista, ya sea usando `notifyDataSetChanged()` o reasignando una nueva lista sin aplicar un mecanismo de diferencias. Esta operación fuerza un *rebind* completo de todos los ítems, elimina animaciones y genera trabajo adicional para la **CPU** y la **GPU**.  
+En listas grandes o con desplazamientos frecuentes, esto se refleja en **jank**, pérdida de fluidez y un mayor consumo de recursos.
+
+Cuando se invalida la lista completa, el sistema debe ejecutar múltiples ciclos de **layout**, **measure** y **draw**, e incluso puede aumentar el **overdraw** si existen vistas superpuestas. Esto se considera un **antipatrón** en `RecyclerView`, el cual está diseñado para manejar **actualizaciones incrementales** de manera eficiente.
+
+Como solución, se realizó una refactorización de `AlbumsAdapter` y `MusiciansAdapter` para utilizar `ListAdapter` junto con `DiffUtil`, permitiendo actualizaciones más eficientes de los elementos.  
+Adicionalmente, se reemplazó la biblioteca de carga de imágenes **Glide** por una estrategia de carga manual mediante **corutinas** y `BitmapFactory`. También se eliminaron recursos de dimensiones que no estaban siendo utilizados.

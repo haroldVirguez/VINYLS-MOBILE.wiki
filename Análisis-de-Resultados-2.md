@@ -1,4 +1,4 @@
-# 📊 Reporte de Resultados – Estrategia de Pruebas Spinify (Sprint 2)
+# 📊 Resultados y Reporte de la Estrategia de Pruebas
 
 Durante esta iteración se ejecutaron distintos tipos de pruebas —**manuales**, **unitarias** y **end-to-end (E2E) con Kraken**— abarcando las cinco historias trabajadas en el sprint: **HU01, HU02, HU03, HU07 y HU08**, con el propósito de validar su correcto funcionamiento, su integración con la arquitectura MVVM y la estabilidad general de la aplicación **Vinyls**.
 

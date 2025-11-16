@@ -135,7 +135,7 @@ Estas optimizaciones mejoraron notablemente la **fluidez**, el **tiempo de carga
 
 # 3. Registro de Errores
 
-Durante las pruebas del Sprint 2 **no se identificaron errores funcionales, estructurales ni de rendimiento**.
+Durante las pruebas del Sprint 2 **no se identificaron errores funcionales, estructurales ni de rendimiento críticos**.
 
 El protocolo definido en la estrategia se mantiene para futuros issues:
 

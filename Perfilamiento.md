@@ -15,11 +15,11 @@
 ## Motorola Edge 40 Pro
 
 | Métrica | Valor |
-|--------|-------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+|--------|--------|
+| CPU | 5% |
+| Memoria  | <img alt="studio64_7bBjC9DIhc" src="https://github.com/user-attachments/assets/79692b62-cca7-41da-96ef-c6dfef6ca37d" /> |
+| Threads | 41 |
+| Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
 
 ## Motorola G6 Forge
 
@@ -37,8 +37,7 @@
 | Métrica | Valor |
 |--------|--------|
 | CPU | 10% |
-| Memoria | 96 MB |
-|  | ![CPU y Memoria](https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57) |
+| Memoria | ![CPU y Memoria](https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57) |
 | Threads | 41 |
 | Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
 
@@ -69,8 +68,7 @@
 | Métrica | Valor |
 |--------|--------|
 | CPU | 10% |
-| Memoria | 96 MB |
-|  | <img alt="studio64_bNaUMa9fVG" src="https://github.com/user-attachments/assets/358dda32-ceaa-4ee2-8cd9-689838f3494a" /> |
+| Memoria | <img alt="studio64_bNaUMa9fVG" src="https://github.com/user-attachments/assets/358dda32-ceaa-4ee2-8cd9-689838f3494a" /> |
 | Threads | 48 |
 | Network | <img alt="studio64_wovyOJV9To" src="https://github.com/user-attachments/assets/48a771a4-9cd3-4760-a967-8ebc83d0fa45" /> |
 

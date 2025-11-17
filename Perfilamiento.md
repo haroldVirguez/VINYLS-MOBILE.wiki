@@ -18,8 +18,8 @@
 |--------|--------|
 | CPU | 5% |
 | Memoria  | <img alt="studio64_7bBjC9DIhc" src="https://github.com/user-attachments/assets/79692b62-cca7-41da-96ef-c6dfef6ca37d" /> |
-| Threads | 41 |
-| Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
+| Threads | 55 |
+| Network | <img alt="studio64_b5fKOaPZtj" src="https://github.com/user-attachments/assets/a8f83eae-50c1-4dca-83e7-d3c956b7d954" /> |
 
 ## Motorola G6 Forge
 

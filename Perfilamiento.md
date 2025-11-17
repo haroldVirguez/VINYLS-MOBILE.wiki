@@ -17,14 +17,12 @@
 - **Memoria (rango observado):**
 - **Threads (cantidad activa):**
 - **Network (si aplica):**
-- **Energy (eventos observados):**
 
 ### Motorola G6 Forge
 - **CPU:**
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ### Motorola Moto X4
 
@@ -34,7 +32,7 @@
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
+<img alt="studio64_RPCQ3NHxrq" src="https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633" />
 
 ---
 
@@ -45,21 +43,18 @@
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ### Motorola G6 Forge
 - **CPU:**
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ### Motorola Moto X4
 - **CPU:**
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ---
 
@@ -70,18 +65,15 @@
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ### Motorola G6 Forge
 - **CPU:**
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**
 
 ### Motorola Moto X4
 - **CPU:**
 - **Memoria:**
 - **Threads:**
 - **Network:**
-- **Energy:**

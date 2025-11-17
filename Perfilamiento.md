@@ -38,7 +38,7 @@
 |--------|--------|
 | CPU | 10% |
 | Memoria | 96 MB |
-| Memoria | ![CPU y Memoria](https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57) |
+|  | ![CPU y Memoria](https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57) |
 | Threads | 41 |
 | Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
 

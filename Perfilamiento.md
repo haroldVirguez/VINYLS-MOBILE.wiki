@@ -80,10 +80,10 @@
 
 | Métrica | Valor |
 |--------|-------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+| CPU | 7% |
+| Memoria | <img alt="studio64_lkAALfLzWC" src="https://github.com/user-attachments/assets/5c4bf300-f073-4aa4-9d73-89c20df9eacb" /> |
+| Threads | 67 |
+| Network | <img alt="studio64_SCOJ0MmjgU" src="https://github.com/user-attachments/assets/b964e684-ec42-48d0-b158-e36f3cdce82c" /> |
 
 ## Motorola G6 Forge
 

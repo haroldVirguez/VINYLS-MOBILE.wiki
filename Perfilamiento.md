@@ -48,11 +48,11 @@
 ## Motorola Edge 40 Pro
 
 | Métrica | Valor |
-|--------|-------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+|--------|--------|
+| CPU | 10% |
+| Memoria | <img alt="studio64_UPA0roFXdv" src="https://github.com/user-attachments/assets/49e58f3a-c7e6-4443-ac36-cf42d6554a04" /> |
+| Threads | 48 |
+| Network | <img alt="studio64_lrbhmXrFfx" src="https://github.com/user-attachments/assets/4a2d63b1-a00c-426f-ba5d-0428e727fbb6" /> |
 
 ## Motorola G6 Forge
 

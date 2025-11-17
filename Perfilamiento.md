@@ -28,7 +28,7 @@
 
 ### Motorola Moto X4
 
-<img width="1920" height="1020" alt="studio64_Ed4R1dfrS0" src="https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57" />
+<img alt="studio64_Ed4R1dfrS0" src="https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57" />
 
 - **CPU:**
 - **Memoria:**

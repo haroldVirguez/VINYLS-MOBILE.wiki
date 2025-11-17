@@ -12,68 +12,94 @@
 
 # HU 1: Consultar el listado de artistas
 
-### Motorola Edge 40 Pro
-- **CPU (picos observados):**
-- **Memoria (rango observado):**
-- **Threads (cantidad activa):**
-- **Network (si aplica):**
+## Motorola Edge 40 Pro
 
-### Motorola G6 Forge
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+| Métrica | Valor |
+|--------|-------|
+| CPU (picos observados) |  |
+| Memoria (rango observado) |  |
+| Threads (cantidad activa) |  |
+| Network (si aplica) |  |
 
-### Motorola Moto X4
+## Motorola G6 Forge
 
-<img alt="studio64_Ed4R1dfrS0" src="https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57" />
+| Métrica | Valor |
+|--------|-------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
-- **CPU:** 10%
-- **Memoria:** 96 MB
-- **Threads:** 41
-- **Network:**
-<img alt="studio64_RPCQ3NHxrq" src="https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633" />
+## Motorola Moto X4
+
+### Valores
+
+| Métrica | Valor |
+|--------|--------|
+| CPU | 10% |
+| Memoria | 96 MB |
+| Memoria | ![CPU y Memoria](https://github.com/user-attachments/assets/9b985013-0c81-4112-8922-12d446bbab57) |
+| Threads | 41 |
+| Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
 
 ---
 
 # HU 2: Asociar tracks con un álbum
 
-### Motorola Edge 40 Pro
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+## Motorola Edge 40 Pro
 
-### Motorola G6 Forge
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+| Métrica | Valor |
+|--------|-------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
-### Motorola Moto X4
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+## Motorola G6 Forge
+
+| Métrica | Valor |
+|--------|-------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
+
+## Motorola Moto X4
+
+| Métrica | Valor |
+|--------|--------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
 ---
 
 # HU 3: Crear un álbum
 
-### Motorola Edge 40 Pro
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+## Motorola Edge 40 Pro
 
-### Motorola G6 Forge
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+| Métrica | Valor |
+|--------|-------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
-### Motorola Moto X4
-- **CPU:**
-- **Memoria:**
-- **Threads:**
-- **Network:**
+## Motorola G6 Forge
+
+| Métrica | Valor |
+|--------|-------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
+
+## Motorola Moto X4
+
+| Métrica | Valor |
+|--------|--------|
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |

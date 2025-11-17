@@ -16,10 +16,10 @@
 
 | Métrica | Valor |
 |--------|-------|
-| CPU (picos observados) |  |
-| Memoria (rango observado) |  |
-| Threads (cantidad activa) |  |
-| Network (si aplica) |  |
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
 ## Motorola G6 Forge
 

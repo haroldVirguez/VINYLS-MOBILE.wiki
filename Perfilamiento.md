@@ -80,19 +80,19 @@
 
 | Métrica | Valor |
 |--------|-------|
-| CPU | <img alt="studio64_nMh5lXRhPL" src="https://github.com/user-attachments/assets/bd8da86d-7ddc-4562-ab41-767dba9e93dd" /> |
-| Memoria | 30% |
-| Threads | 52 |
-| Network | <img alt="studio64_FKtyNJXWGu" src="https://github.com/user-attachments/assets/a1d56fac-7cf5-40b9-a1ef-7068fdbd25c6" /> |
+| CPU |  |
+| Memoria |  |
+| Threads |  |
+| Network |  |
 
 ## Motorola G6 Forge
 
 | Métrica | Valor |
 |--------|-------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+| CPU | <img alt="studio64_nMh5lXRhPL" src="https://github.com/user-attachments/assets/bd8da86d-7ddc-4562-ab41-767dba9e93dd" /> |
+| Memoria | 30% |
+| Threads | 52 |
+| Network | <img alt="studio64_FKtyNJXWGu" src="https://github.com/user-attachments/assets/a1d56fac-7cf5-40b9-a1ef-7068fdbd25c6" /> |
 
 ## Motorola Moto X4
 

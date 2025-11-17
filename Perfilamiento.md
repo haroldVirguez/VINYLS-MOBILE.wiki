@@ -25,10 +25,10 @@
 
 | Métrica | Valor |
 |--------|-------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+| CPU | 15% |
+| Memoria | <img alt="studio64_UpPhobNJB9" src="https://github.com/user-attachments/assets/80b060d0-1dd3-4ad9-94cb-6967c8dce646" /> |
+| Threads | 48 |
+| Network | <img alt="studio64_eLc6eGbcm4" src="https://github.com/user-attachments/assets/dd55c2b8-4b17-4822-9b61-923312d0ccc4" /> |
 
 ## Motorola Moto X4
 

@@ -72,7 +72,7 @@
 | Memoria | 96 MB |
 |  | <img alt="studio64_bNaUMa9fVG" src="https://github.com/user-attachments/assets/358dda32-ceaa-4ee2-8cd9-689838f3494a" /> |
 | Threads | 48 |
-| Network | <img width="1920" height="1020" alt="studio64_wovyOJV9To" src="https://github.com/user-attachments/assets/48a771a4-9cd3-4760-a967-8ebc83d0fa45" /> |
+| Network | <img alt="studio64_wovyOJV9To" src="https://github.com/user-attachments/assets/48a771a4-9cd3-4760-a967-8ebc83d0fa45" /> |
 
 ---
 

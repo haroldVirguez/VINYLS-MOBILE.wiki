@@ -82,15 +82,16 @@ npm run test:android
 
 ### ✔️ Resultado
 ```
-2 scenarios (2 passed)
-7 steps (7 passed)
+5 scenarios (5 passed)
+23 steps (23 passed)
 ```
 
 Reportes disponibles en:
 ```
 e2e-kraken/reports/index.html
 ```
-<img alt="Screenshot 2025-11-16 at 4 35 36 PM" src="https://github.com/user-attachments/assets/c53cbb90-e07d-45c2-b588-db22eefcb152" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/a71a4ff7-2cc7-4877-974f-3e668de269df" />
 
 ---
 

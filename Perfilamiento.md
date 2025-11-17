@@ -68,10 +68,11 @@
 
 | Métrica | Valor |
 |--------|--------|
-| CPU |  |
-| Memoria |  |
-| Threads |  |
-| Network |  |
+| CPU | 10% |
+| Memoria | 96 MB |
+|  | <img alt="studio64_bNaUMa9fVG" src="https://github.com/user-attachments/assets/358dda32-ceaa-4ee2-8cd9-689838f3494a" /> |
+| Threads | 41 |
+| Network | ![Network](https://github.com/user-attachments/assets/eac012a4-63d2-43e4-9a8b-01b7245c9633) |
 
 ---
 

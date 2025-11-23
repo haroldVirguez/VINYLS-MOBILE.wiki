@@ -76,7 +76,7 @@ También se discutió la necesidad de **reportar los resultados** directamente e
 ---
 
 ## 🎥 Evidencia
-<img alt="Screenshot 2025-11-23 at 2 03 07 PM" src="https://github.com/user-attachments/assets/4e93526c-4793-44fa-adcb-1a6f5dcb8c6f" />
+<img width="474" height="80" alt="Screenshot 2025-11-23 at 2 03 07 PM" src="https://github.com/user-attachments/assets/4af86f10-d5d9-4df3-8ca3-a86248ddca08" />
 
 ---
 

@@ -10,3 +10,5 @@ En esta sección se documentan las reuniones y avances del equipo.
 - [Bitácora 4](Bitácora-4) 
 - [Bitácora 5](Bitácora-5) 
 - [Bitácora 6](Bitácora-6) 
+- [Bitácora 7](Bitácora-7) 
+- [Bitácora 8](Bitácora-8) 

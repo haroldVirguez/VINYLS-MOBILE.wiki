@@ -81,5 +81,5 @@ También se discutió la necesidad de **reportar los resultados** directamente e
 ---
 
 ## 📅 Próxima reunión  
-**Fecha tentativa:** 24 de Noviembre de 2025  
+**Fecha tentativa:** 25 de Noviembre de 2025  
 **Objetivo:** Revisión final antes de la entrega y verificación de criterios de evaluación.

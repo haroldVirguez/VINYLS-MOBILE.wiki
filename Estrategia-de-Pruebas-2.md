@@ -209,4 +209,3 @@ La estrategia seguirá priorizando la automatización, pero ahora incorporará p
 ## 3. Conclusión
 
 La estrategia de pruebas del Sprint 2 **ampliará el alcance** de validación funcional y de calidad, integrando aspectos de **rendimiento, estabilidad y documentación técnica**.  
-De esta manera, se garantizará que **Spinify** cumpla con los estándares de calidad esperados.

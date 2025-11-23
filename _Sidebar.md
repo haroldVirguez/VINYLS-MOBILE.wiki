@@ -26,5 +26,11 @@
 - [Micro-optimizaciones](Micro-optimizaciones)
 - [Prevención ANR](Prevencion-de-ANR)
 - [Perfilamiento](Perfilamiento)
+- [Reflexión Estimación](Reflexión-Estimación-SP2)
+- [Gráfica de Velocidad](Gráfica-de-Velocidad)
 
 ## [Sprint 3](Sprint-3)
+- [Estrategia de Pruebas](Estrategia-de-Pruebas-3)
+- [Análisis de Resultados](Análisis-de-Resultados-3)
+- [Arquitectura](Arquitectura)
+- [Retrospectiva](Retrospectiva-SP3)

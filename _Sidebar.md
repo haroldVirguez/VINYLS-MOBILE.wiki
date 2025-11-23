@@ -33,3 +33,6 @@
 - [Estrategia de Pruebas](Estrategia-de-Pruebas-3)
 - [Análisis de Resultados](Análisis-de-Resultados-3)
 - [Arquitectura](Arquitectura)
+- [Micro-optimizaciones](Micro-optimizaciones-2)
+- [Prevención ANR](Prevencion-de-ANR-2)
+- [Perfilamiento](Perfilamiento-2)

@@ -114,7 +114,7 @@ Los siguientes objetivos guiarán la estrategia de pruebas del Sprint 2, enfocad
 
 ### 2.4. Duración de la Iteración de Pruebas
 
-La iteración de pruebas para el Sprint 4 tendrá una duración de 6 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint. Durante este periodo se realizarán las siguientes actividades:
+La iteración de pruebas para el Sprint 2 tendrá una duración de 6 días, correspondientes a los últimos días del mismo ciclo de desarrollo del sprint. Durante este periodo se realizarán las siguientes actividades:
 
 - **1 día:** Implementación y ejecución de **pruebas manuales** 
 - **2 días:** Diseño y ejecución de **pruebas E2E automatizadas**.  
@@ -122,6 +122,8 @@ La iteración de pruebas para el Sprint 4 tendrá una duración de 6 días, corr
 - **1 día:** **Documentación y consolidación de resultados.**
 
 El tiempo total estimado es de **20 horas** de trabajo distribuido entre los cuatro integrantes encargados de las pruebas.
+
+---
 
 ### 2.5. Presupuesto de Pruebas
 

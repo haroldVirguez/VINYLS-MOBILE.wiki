@@ -9,15 +9,15 @@
 
 ---
 
-# 1. Aplicación Bajo Pruebas
+## 1. Aplicación Bajo Pruebas
 
-## 1.1. Nombre de la Aplicación  
-**Spinify**
+### 1.1. Nombre de la Aplicación: **Spinify**
 
-## 1.2. Versión  
-**5.0**
+### 1.2. Versión: **5.0**
 
-## 1.3. Descripción  
+---
+
+### 1.3. Descripción  
 **Spinify** es una aplicación móvil que permite a los usuarios explorar y gestionar información sobre el mundo musical de forma organizada y atractiva.  
 La plataforma está dirigida tanto a **visitantes**, interesados en descubrir artistas y álbumes, como a **coleccionistas registrados**, que pueden enriquecer el catálogo y compartir sus gustos musicales.
 
@@ -29,7 +29,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 **Spinify** integra estas funcionalidades dentro de una **interfaz moderna** que facilita la búsqueda, filtrado y visualización de álbumes, artistas y coleccionistas, ofreciendo una experiencia centrada en la exploración musical y la participación de los usuarios.
 
-## 1.4. Funcionalidades Core
+### 1.4. Funcionalidades Core
 
 #### 🎵 Álbum
 - **Catálogo de álbumes:** Permite a los usuarios navegar por un catálogo visual e interactivo de álbumes, con opciones de búsqueda y filtrado.  
@@ -56,7 +56,7 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 ---
 
-## 1.5. Arquitectura  
+### 1.5. Arquitectura  
 👉 [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EbtwAjQ-VxJKmllDYSgzj_IB1402z3VmWo82HLfXtmpUkg?e=Rpdmcd)
 
 👉[Diagrama de Contexto](https://uniandes-my.sharepoint.com/:i:/g/personal/f_parrav_uniandes_edu_co/EZDQHmJq_aNPqaQEDMBkpKcBN_L9biTUydF0HkTEnAjTQA?e=4qm830)
@@ -67,9 +67,9 @@ También pueden actualizar la información de los artistas, agregar músicos a b
 
 ---
 
-# 2. Contexto de la Estrategia de Pruebas
+## 2. Contexto de la Estrategia de Pruebas
 
-## 2.1. Actualización general  
+### 2.1. Actualización general  
 La estrategia de pruebas del Sprint 3 incorpora:
 
 - Validación completa de HU04, HU05 y HU06  
@@ -78,14 +78,14 @@ La estrategia de pruebas del Sprint 3 incorpora:
 - Validación de accesibilidad con **AccessibilityScanner**  
 - Nuevas pruebas de rendimiento en vistas de artista y coleccionista  
 
-## 2.2. Cambios frente al Sprint 2  
+### 2.2. Cambios frente al Sprint 2  
 - Nuevas historias de usuario añadidas al plan: HU04, HU05, HU06  
 - Pruebas de reconocimiento obligatorias (sistemáticas y aleatorias)  
 - Inclusión formal de validación de accesibilidad  
 - Extensión del perfilamiento a nuevas pantallas y flujos  
 - Expansión de pruebas E2E con Kraken
 
-## 2.3. Objetivos
+### 2.3. Objetivos
 
 | **ID** | **Objetivo** |
 |--------|-------------------------------------|
@@ -118,7 +118,7 @@ El tiempo total estimado es de **20 horas** de trabajo distribuido entre los cua
 
 ### 2.5. Presupuesto de Pruebas
 
-### 2.5.1. Recursos Humanos  
+#### 2.5.1. Recursos Humanos  
 - 1 Ingeniero senior  
 - 2 Ingenieros mid  
 - 1 Ingeniero junior  
@@ -150,7 +150,7 @@ Se tendrá una dedicación aproximada de **8 horas semanales cada uno**. Cada in
 - Repositorio GitHub con control de versiones y documentación   
 
 
-### 2.5.3. Recursos Económicos  
+#### 2.5.3. Recursos Económicos  
 No se contempla la contratación de personal ni la adquisición de servicios externos.  
 El equipo actual asumirá las tareas de planeación, ejecución y documentación de las pruebas dentro de las horas asignadas al Sprint.  
 
@@ -158,7 +158,7 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 
 ---
 
-# 2.6. TNT (Técnicas, Niveles y Tipos) – Sprint 3
+### 2.6. TNT (Técnicas, Niveles y Tipos) – Sprint 3
 
 | **TNT ID** | **Técnica** | **Nivel** | **Tipo** | **Objetivo(s)** | **Justificación** |
 |-------------|-------------|-----------|-----------|------------------|--------------------|
@@ -172,7 +172,7 @@ El **presupuesto total de pruebas** se limita al uso de recursos internos del eq
 
 ---
 
-## 2.7. Distribución de Esfuerzo y Responsabilidades – Sprint 3
+### 2.7. Distribución de Esfuerzo y Responsabilidades – Sprint 3
 
 Para el Sprint 3, el esfuerzo de pruebas se distribuye en **6 días**, alineado con las actividades definidas para esta iteración:  
 pruebas manuales, E2E, reconocimiento, accesibilidad, perfilamiento y documentación.  
@@ -188,18 +188,16 @@ Cada día se asigna de forma clara a una actividad principal para asegurar foco,
 | Documentación, consolidación y registro de issues | Todo el equipo | 1 día | GitHub / Wiki / Markdown | OBJ03, OBJ09 |
 
 ---
-
-### 🗓️ Resumen del cronograma de trabajo (6 días)
-
-- **Día 1:** Pruebas manuales (Jonatan)  
-- **Día 2:** Pruebas E2E con Kraken (Fernando)  
-- **Día 3:** Pruebas de reconocimiento (Todo el equipo)  
-- **Día 4:** Validación de accesibilidad (Fernando)  
-- **Día 5:** Perfilamiento y análisis de rendimiento (Daniel)  
-- **Día 6:** Documentación final + issues (Todo el equipo)
+> **Resumen del cronograma de trabajo:**  
+> - **Día 1:** Pruebas manuales (Jonatan)  
+> - **Día 2:** Pruebas E2E con Kraken (Fernando)  
+> - **Día 3:** Pruebas de reconocimiento (Todo el equipo)  
+> - **Día 4:** Validación de accesibilidad (Fernando)  
+> - **Día 5:** Perfilamiento y análisis de rendimiento (Daniel)  
+> - **Día 6:** Documentación final + issues (Todo el equipo)
 
 ---
 
-# 3. Conclusión  
+## 3. Conclusión  
 
 La estrategia de pruebas del Sprint 3 amplía la cobertura funcional, incorpora pruebas de reconocimiento y accesibilidad por primera vez, y fortalece la validación de rendimiento y estabilidad de Spinify.

@@ -34,8 +34,6 @@ Dado que el Sprint 1 confirmó la coherencia entre:
 - **96 horas totales del equipo**  
 - Sin necesidad de modificar la velocidad prevista  
 
-El marco de estimación continúa siendo consistente y confiable para las siguientes iteraciones.
-
 ---
 
 ## Conclusión  

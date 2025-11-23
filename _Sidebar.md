@@ -33,4 +33,3 @@
 - [Estrategia de Pruebas](Estrategia-de-Pruebas-3)
 - [Análisis de Resultados](Análisis-de-Resultados-3)
 - [Arquitectura](Arquitectura)
-- [Retrospectiva](Retrospectiva-SP3)

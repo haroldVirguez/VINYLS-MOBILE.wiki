@@ -15,10 +15,10 @@
 - [Análisis de Resultados](Análisis-de-Resultados)
 - [Arquitectura](Arquitectura)
 - [Retrospectiva](Retrospectiva-SP1)
-- [Reflexión Estimación SP1](Reflexión-Estimación-SP1)
 - [Gráfica de Velocidad](Gráfica-de-Velocidad)
 
 ## [Sprint 2](Sprint-2)
+- [Reflexión Estimación SP1](Reflexión-Estimación-SP1)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas-2)
 - [Análisis de Resultados](Análisis-de-Resultados-2)
 - [Arquitectura](Arquitectura)
@@ -26,10 +26,10 @@
 - [Micro-optimizaciones](Micro-optimizaciones)
 - [Prevención ANR](Prevencion-de-ANR)
 - [Perfilamiento](Perfilamiento)
-- [Reflexión Estimación SP2](Reflexión-Estimación-SP2)
 - [Gráfica de Velocidad](Gráfica-de-Velocidad)
 
 ## [Sprint 3](Sprint-3)
+- [Reflexión Estimación SP2](Reflexión-Estimación-SP2)
 - [Estrategia de Pruebas](Estrategia-de-Pruebas-3)
 - [Análisis de Resultados](Análisis-de-Resultados-3)
 - [Arquitectura](Arquitectura)

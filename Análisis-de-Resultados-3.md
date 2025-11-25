@@ -115,8 +115,11 @@ Se ejecutaron:
 - Exploración aleatoria con Monkey  
 
 ### ✔️ Resultado
-No se identificaron fallos críticos.  
-Los flujos se mantuvieron estables bajo interacciones inesperadas.
+
+**
+**
+**
+**
 
 ---
 

@@ -151,8 +151,10 @@ El rendimiento del módulo de artistas y coleccionistas mostró tiempos de carga
 
 ### ✔️ Corrección de mejoras identificadas
 
-Las observaciones relacionadas con el uso adecuado de hilos para evitar **ANRs** y la optimización del **consumo de memoria** fueron atendidas durante el sprint. Se aplicaron los ajustes correspondientes en los ViewModels (uso de `Dispatchers.IO`) y en los repositories (eliminación de operaciones innecesarias como `map { dto -> dto }`).  
+Las observaciones relacionadas con el uso adecuado de hilos para evitar **ANRs** y la optimización del **consumo de memoria** fueron atendidas durante el sprint 3. Se aplicaron los ajustes correspondientes en los ViewModels (uso de `Dispatchers.IO`) y en los repositories (eliminación de operaciones innecesarias como `map { dto -> dto }`).  
+
 Para dejar trazabilidad de estos cambios, se registraron las mejoras como issues en el **kanban del proyecto**, asegurando su seguimiento y documentación dentro del flujo de trabajo del equipo.
+<img width="333" height="162" alt="Screenshot 2025-11-24 at 9 05 18 PM" src="https://github.com/user-attachments/assets/48d2cdfd-6f40-485b-a091-3e2bf2a5788f" />
 
 ---
 
@@ -168,15 +170,17 @@ Spinify/
 ```
 ---
 
-# 🧩 5. Conclusiones Finales del Sprint 3
+# 🧩 Conclusión del Sprint 1 → 2 → 3
 
-Las historias HU04, HU05 y HU06 se validaron completamente.  
-El equipo logró:
+Las ocho historias de usuario trabajadas hasta este punto —incluyendo HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08— se encuentran completamente validadas y operando de manera estable dentro de la aplicación.  
+Durante este sprint, el equipo consolidó de forma significativa la calidad global de **Spinify**, abarcando tanto la funcionalidad como la experiencia del usuario y el desempeño técnico.
 
-- Integración funcional estable en artistas y coleccionistas  
-- Ejecución exitosa de pruebas manuales, unitarias, E2E y reconocimiento  
-- Corrección de todas las sugerencias de accesibilidad  
-- Rendimiento consistente con mejoras visuales y técnicas  
-- Arquitectura MVVM robusta sin regresiones  
+Se logró:
 
-Spinify presenta una versión más madura, accesible y estable tras este sprint.
+- Integración funcional estable en los módulos de **artistas, coleccionistas y álbumes**, verificando correctamente los flujos cruzados entre ellos.  
+- Ejecución exitosa de **pruebas manuales, unitarias, E2E, reconocimiento sistemático y aleatorio**, garantizando robustez incluso bajo interacciones inesperadas.  
+- Corrección completa de las observaciones de **accesibilidad**, eliminando sugerencias de touch target y contraste mediante ajustes de UI y buenas prácticas.  
+- Optimización del rendimiento a nivel visual y técnico gracias al uso adecuado de **caching, Glide, reducción de layouts** y manejo eficiente de hilos para evitar ANRs.  
+- Validación de estabilidad entre View–ViewModel–Repository dentro de una **arquitectura MVVM madura**, sin regresiones a pesar del aumento de complejidad funcional.  
+
+En conjunto, Spinify avanza hacia una versión mucho más sólida, accesible, fluida y confiable. Este sprint representa un hito importante en la consolidación técnica de la aplicación, preparando una base robusta para las funcionalidades restantes y el cierre del proyecto.

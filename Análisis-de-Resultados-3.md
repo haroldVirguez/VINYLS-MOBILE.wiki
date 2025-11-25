@@ -133,7 +133,7 @@ Se aplicaron las correcciones y la herramienta reportó **0 sugerencias** en las
 
 ---
 
-## 📈 1.6. Rendimiento y Micro-Optimizaciones (TNT04)
+## 📈 1.6. Rendimiento y [Micro-Optimizaciones](Micro-optimizaciones-2) (TNT04)
 
 ### Mejoras aplicadas
 - Layouts simplificados  

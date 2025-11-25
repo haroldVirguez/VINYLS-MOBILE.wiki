@@ -120,7 +120,7 @@ Los flujos se mantuvieron estables bajo interacciones inesperadas.
 
 ---
 
-## ♿ 1.5. Pruebas de Accesibilidad (TNT07)
+## ♿ 1.5. Pruebas de [Accesibilidad](Accesibilidad) (TNT07)
 
 Se utilizó **Accessibility Scanner**, encontrando mejoras necesarias en:
 

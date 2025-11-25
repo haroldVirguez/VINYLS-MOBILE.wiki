@@ -64,7 +64,9 @@ Los resultados se encuentran en:
 Finder/File Explorer: 
 app/build/reports/tests/testE2eDebugUnitTest/index.html
 ```
-<img alt="Screenshot 2025-11-16 at 4 31 47 PM" src="https://github.com/user-attachments/assets/30efae7d-cc1f-4d08-8e20-4261a76a578f" />
+<img alt="Screenshot 2025-11-24 at 8 29 29 PM" src="https://github.com/user-attachments/assets/9685b92d-0cdf-4d07-aa3f-458c34cc9dc2" />
+
+
 ---
 
 ## 🤖 1.3. Pruebas End-to-End (Kraken) – TNT03

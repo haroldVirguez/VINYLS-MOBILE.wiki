@@ -59,7 +59,7 @@ BUILD SUCCESSFUL
 - Aumento en la cobertura de componentes críticos  
 - Se validó la coherencia estructural del modelo MVVM y métodos asíncronos con corutinas
 
-Los resultados se encuentran en:
+Reporte disponible en:
 ```
 Finder/File Explorer: 
 app/build/reports/tests/testE2eDebugUnitTest/index.html
@@ -78,15 +78,32 @@ app/build/reports/tests/testE2eDebugUnitTest/index.html
 - Validación del diálogo de agregar canción  
 
 ### ✔️ Ejecución
+Raíz del proyecto:
 ```
-npm run test:Android
+adb devices
+appium
+```
+E2E-Mock-API
+```
+npm run start
+```
+E2E-Kraken
+```
+npm run test:android
 ```
 
 ### ✔️ Resultado
-Todos los escenarios y pasos pasaron exitosamente.
+```
+8 scenarios (8 passed)
+41 steps (41 passed)
+4m05.476s (executing steps: 4m05.456s)
+```
 
-Reportes:  
-`e2e-kraken/reports/index.html`
+Reporte disponible en:
+```
+e2e-kraken/reports/index.html
+```
+<img alt="Screenshot 2025-11-24 at 8 44 52 PM" src="https://github.com/user-attachments/assets/73bafcb0-e98d-44e4-b951-deb233869e0f" />
 
 ---
 

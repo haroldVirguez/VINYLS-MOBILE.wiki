@@ -149,8 +149,10 @@ El rendimiento del módulo de artistas y coleccionistas mostró tiempos de carga
 
 # ⚠️ Registro de Errores
 
-No se identificaron errores funcionales críticos.  
-Solo hallazgos menores de accesibilidad, solucionados durante el sprint.
+### ✔️ Corrección de mejoras identificadas
+
+Las observaciones relacionadas con el uso adecuado de hilos para evitar **ANRs** y la optimización del **consumo de memoria** fueron atendidas durante el sprint. Se aplicaron los ajustes correspondientes en los ViewModels (uso de `Dispatchers.IO`) y en los repositories (eliminación de operaciones innecesarias como `map { dto -> dto }`).  
+Para dejar trazabilidad de estos cambios, se registraron las mejoras como issues en el **kanban del proyecto**, asegurando su seguimiento y documentación dentro del flujo de trabajo del equipo.
 
 ---
 

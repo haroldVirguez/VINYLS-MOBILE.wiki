@@ -107,7 +107,7 @@ e2e-kraken/reports/index.html
 
 ---
 
-## 🔎 1.4. Pruebas de Reconocimiento (TNT05–TNT06)
+## 🔎 1.4. [Pruebas de Reconocimiento](Pruebas-Reconocimiento) (TNT05–TNT06)
 
 Se ejecutaron:
 

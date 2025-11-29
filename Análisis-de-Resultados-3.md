@@ -111,8 +111,8 @@ e2e-kraken/reports/index.html
 
 Se ejecutaron:
 
-- Exploraciones sistemáticas por rutas definidas  
-- Exploración aleatoria con Monkey  
+- [Exploraciones sistemáticas](Pruebas-Reconocimiento#ripper-firebase-test-lab)
+- [Exploración aleatoria con Monkey](Pruebas-Reconocimiento#monkey)
 
 ### ✔️ Resultado
 

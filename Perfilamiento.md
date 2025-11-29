@@ -103,7 +103,7 @@
 | Threads | 50 |
 | Network | <img alt="studio64_SYtgre1GD8" src="https://github.com/user-attachments/assets/7874bd1c-3263-4afb-a7fa-b3d719071664" /> |
 
-# Conslusiones
+# Conclusiones
 
 Luego de perfilar las tres historias de usuario seleccionadas en los tres dispositivos físicos (Edge 40 Pro, Moto X4 y G6 Forge), se obtuvieron las siguientes conclusiones generales:
 

@@ -102,3 +102,32 @@
 | Memoria | <img alt="studio64_VYQ7JHYMnI" src="https://github.com/user-attachments/assets/b1324d5a-44d7-40f8-bd3b-74c3b02ca148" /> |
 | Threads | 50 |
 | Network | <img alt="studio64_SYtgre1GD8" src="https://github.com/user-attachments/assets/7874bd1c-3263-4afb-a7fa-b3d719071664" /> |
+
+# Conslusiones
+
+Luego de perfilar las tres historias de usuario seleccionadas en los tres dispositivos físicos (Edge 40 Pro, Moto X4 y G6 Forge), se obtuvieron las siguientes conclusiones generales:
+
+1. Rendimiento general:
+   La aplicación reacciona dentro de los tiempos esperados en todos los dispositivos. Las transiciones, listados y operaciones principales mantienen una experiencia fluida. No se presentaron ANRs ni bloqueos del hilo principal.
+
+2. Impacto de las corutinas:
+   El uso adecuado de corutinas permitió mover operaciones costosas al hilo secundario, lo cual se reflejó en menores picos de CPU y una mayor fluidez general. Esta fue probablemente la optimización con mayor impacto directo en el desempeño.
+
+3. Uso de CPU:
+   Existe variación entre dispositivos:
+   - Edge 40 Pro mantiene un consumo bajo (5–7%), coherente con su hardware de gama alta.
+   - Moto X4 presenta consumo medio (10%).
+   - Motorola G6 Forge es el que más esfuerzo requiere (15–30%), especialmente en la HU 3 (Crear álbum), donde se percibe mayor lentitud.
+   Esta diferencia confirma que el desempeño cambia de acuerdo con la fragmentación de hardware.
+
+4. Uso de memoria:
+   El consumo de memoria fue estable y proporcional a la RAM de cada dispositivo. No se identificaron fugas de memoria. La app maneja correctamente el ciclo de vida y los objetos utilizados en las pantallas probadas.
+
+5. Consumo de batería y hardware:
+   No se apreciaron indicios de consumo excesivo. No se encontró actividad persistente en segundo plano ni patrones que sugieran "energy leaks".
+
+6. Fragmentación:
+   Los resultados muestran diferencias entre dispositivos, especialmente en el Motorola G6 Forge donde el rendimiento es más limitado. La app sigue siendo utilizable, pero el hardware más antiguo sí genera tiempos ligeramente mayores al procesar los flujos más pesados.
+
+7. Estabilidad general:
+   En todos los dispositivos, la aplicación completó los flujos sin cierres inesperados, sin OutOfMemoryErrors y sin congelamientos prolongados.

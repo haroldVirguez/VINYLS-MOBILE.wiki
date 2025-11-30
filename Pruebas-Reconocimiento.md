@@ -34,3 +34,5 @@
 Vemos como para 500 y 10000 eventos la aplicacion funciona sin fallos usando un throtlle de 300 ms, esto para que le de tiempo a las navegaciones de completarse y que la aplicacion no crashee. Por otro lado, si no le ponemos throttle vemos como la aplicacion crashea cerca de los 2000 eventos y esto es por lo que se evidencia en el issue relacionado al caso de ejecucion, que en pocas palabras es por no validar en el codigo si podemos hacer la transicion desde el fracmento en el que está el monkey.
 
 ## Ripper (Firebase Test Lab)
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee0955ec-9151-4f44-b952-2a6428fa4b9e" />

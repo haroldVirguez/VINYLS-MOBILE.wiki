@@ -114,12 +114,6 @@ Se ejecutaron:
 - [Exploraciones sistemáticas](Pruebas-Reconocimiento#ripper-firebase-test-lab)
 - [Exploración aleatoria con Monkey](Pruebas-Reconocimiento#monkey)
 
-### ✔️ Resultado
-
-**  
-**  
-**  
-**  
 
 ---
 

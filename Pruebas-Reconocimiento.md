@@ -36,3 +36,5 @@ Vemos como para 500 y 10000 eventos la aplicacion funciona sin fallos usando un 
 ## Ripper (Firebase Test Lab)
 
 <img alt="image" src="https://github.com/user-attachments/assets/ee0955ec-9151-4f44-b952-2a6428fa4b9e" />
+
+* Video: [Link](https://drive.google.com/file/d/1VhGRwsmgErIImmtzC3aHhfstB2frrnjy/view?usp=sharing)

@@ -1,8 +1,5 @@
 ## Monkey
 
-* **Videos**:  [**Link**](https://drive.google.com/drive/folders/1JRHECgRdWPKIO78k-jfQlz-dqGI0Gok1?usp=sharing)
-
-
 
 
 ### Ejecucion 500 Eventos

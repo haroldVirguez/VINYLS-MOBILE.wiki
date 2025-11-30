@@ -1,7 +1,6 @@
 # Ajustes en uso de `FrameLayout` 
 
-Resumen
-- Cambio observado: se eliminó un contenedor `FrameLayout` (envoltorio) innecesario y se dejó `ScrollView` como root (o se redujo una capa de layout redundante). Esto simplifica la jerarquía de vistas.
+Se eliminó un contenedor `FrameLayout` (envoltorio) innecesario y se dejó `ScrollView` como root (o se redujo una capa de layout redundante). Esto simplifica la jerarquía de vistas.
 
 Contrato
 - Entrada: layout XML con una capa extra de contenedor (por ejemplo un `FrameLayout`) que únicamente envuelve un `ScrollView` y su contenido.

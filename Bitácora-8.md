@@ -98,4 +98,5 @@ Durante la reunión se revisó lo completado desde la semana 7 y lo pendiente pa
 ---
 
 ## 📅 Próxima reunión
+**Fecha tentativa:** 29 de Noviembre de 2025  
 **Objetivo:** Validación final de entrega y checklist antes del envío.
